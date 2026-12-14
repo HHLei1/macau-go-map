@@ -8,7 +8,7 @@ const defaultExperiences=()=>[
   {id:'exp-3',author:'@coloane_breeze',textZh:'照著「城市裡還有自然嗎？」走了一趟龍環葡韻濕地，第一次在市區旁靜靜看到這麼多白鷺在紅樹林間覓食。',textEn:'Walked the Taipa wetland route and watched egrets right beside the city.',image:'assets/flat-coast.webp'},
   {id:'exp-4',author:'@ah_fai_walk',textZh:'以前總覺得皮鞋穿舊或鞋底開膠就該丟掉再買一雙，後來在地圖上看到亞婆井附近還有一位老師傅堅持手工補鞋。那天把穿了五年的牛津鞋拿過去，師傅仔細檢查縫線後花了半小時細心修補，還教我平常怎麼上油保養。拿回修好的鞋那一刻真的很有溫度，修補的不只是物件，也是這座城市惜物的人情味。',textEn:'Used to toss worn-out shoes until I found an old cobbler near Lilau Square on the map. He repaired my five-year-old pair in half an hour and taught me how to care for the leather.',image:''},
   {id:'exp-5',author:'@kit_cycling',textZh:'上週騎單車經過筷子基時後輪突然漏氣，急忙打開地圖搜尋「修」，果然找到轉角處的單車維修點。師傅十幾分鐘就幫我補好內胎，還順手調校了煞車鬆緊，收費公道又不用換掉整條輪胎，環保又省錢。',textEn:'Got a flat tyre near Fai Chi Kei and found a neighbourhood bike repair spot within minutes—patched and tuned in fifteen minutes without wasting a new tube.',image:'assets/flat-repairbike.webp'},
-  {id:'exp-6',author:'@sara_reads',textZh:'很喜歡網站裡的人物故事專訪，本來只是想查幾個環保店舖的地址，結果一口氣把阿發師傅、社區菜園和青年行動的文章全讀完了。原來澳門的街巷裡藏著這麼多默默堅持永續生活的小人物，他們不喊口號，只是日復一日把一件小事做好。每次心情浮躁的時候讀一讀，都會覺得這座城市還有很多值得探索和守護的角落。',textEn:'Came for store addresses and ended up reading every single story. Behind Macau’s busy streets are quiet makers and neighbours keeping sustainability alive every day without fanfare.',image:''},
+  {id:'exp-6',author:'@sara_reads',textZh:'很喜歡網站裡的人物故事專訪，本來只是想查幾個環保店舖的地址，結果一口氣把修補師傅、社區農圃和青年行動的文章全讀完了。原來澳門的街巷裡藏著這麼多默默堅持永續生活的小人物，他們不喊口號，只是日復一日把一件小事做好。每次心情浮躁的時候讀一讀，都會覺得這座城市還有很多值得探索和守護的角落。',textEn:'Came for store addresses and ended up reading every single story. Behind Macau’s busy streets are quiet makers and neighbours keeping sustainability alive every day without fanfare.',image:''},
   {id:'exp-7',author:'@lucas_mo',textZh:'帶外地朋友用綠門GO逛下環街市和舊城區，比一般旅遊書更有生活感，朋友超喜歡。',textEn:'Showed visiting friends around Barra Market using Green GO—felt like the real Macau.',image:'assets/flat-market.webp'},
   {id:'exp-8',author:'@eco_student',textZh:'學校環保社團的週末考察路線就是參考這裡設計的！',textEn:'Our school eco-club designed our weekend walk straight from these curated routes!',image:''},
   {id:'exp-9',author:'@patane_oldstreet',textZh:'最近每天下班都會順路打開地圖看看附近有沒有沒去過的綠色小店，已經在「投稿／評價」推薦了一家沙梨頭的舊物選品店，希望之後能看到更多路環和離島的地點加入！',textEn:'I check the map after work for new neighbourhood spots and just submitted a vintage shop in Patane via Contribute / Review. Hoping to see more Coloane places soon!',image:''},
@@ -23,7 +23,7 @@ export const defaultSite=()=>({
   heroBodyZh:'帶入永續旅遊、融入生活、在地探索，走進更綠色、更關懷與更有韌性的日常。每一個人，都是一個地方。',
   heroBodyEn:'Travel slowly, live locally and discover the people shaping a greener, kinder and more resilient Macau.',
   heroImage:'assets/flat-waterfront.webp',
-  heroArticleId:'story-afa',
+  heroArticleId:'story-garden',
   searchPlaceholderZh:'搜尋地點、活動、文章或關鍵字',
   searchPlaceholderEn:'Search places, activities, stories or keywords',
   hotSearchesZh:['修補日常','澳門滋味','親近自然'],
@@ -38,7 +38,7 @@ export const defaultSite=()=>({
     {key:'修',titleZh:'修',titleEn:'Repair',subtitleZh:'延續物件的生命',subtitleEn:'Give objects another life',image:'assets/flat-afa.webp'},
     {key:'去',titleZh:'去',titleEn:'Explore',subtitleZh:'探索澳門之美',subtitleEn:'Discover another Macau',image:'assets/flat-waterfront.webp'},
     {key:'學',titleZh:'學',titleEn:'Learn',subtitleZh:'從自然與社區學習',subtitleEn:'Learn from place and nature',image:'assets/flat-learn.webp'},
-    {key:'參與',titleZh:'參與',titleEn:'Join',subtitleZh:'一起創造改變',subtitleEn:'Take part in local change',image:'assets/flat-youth.webp'}
+    {key:'參與',titleZh:'參與/回收',titleEn:'Join / Recycle',subtitleZh:'一起創造改變',subtitleEn:'Take part in local change',image:'assets/flat-youth.webp'}
   ],
   routesTitleZh:'跟著路線，慢慢走',
   routesTitleEn:'Slow routes through the city',
@@ -51,13 +51,13 @@ export const defaultSite=()=>({
   experiences:defaultExperiences(),
   featureEyebrowZh:'一個地方 · 一段故事',
   featureEyebrowEn:'ONE PLACE · ONE STORY',
-  featureTitleZh:'阿發修鞋店',
-  featureTitleEn:'A Fa Shoe Repair',
-  featureBodyZh:'修補的不只是鞋，也是這座城市的溫度。',
-  featureBodyEn:'Repair preserves more than a pair of shoes. It keeps the city’s memories close.',
-  featureImage:'assets/flat-afa.webp',
+  featureTitleZh:'路環金像農場',
+  featureTitleEn:'Kam Seong Farm',
+  featureBodyZh:'從土地出發，重新認識澳門的綠意與日常。',
+  featureBodyEn:'Reconnect with local soil and everyday greenery in Macau.',
+  featureImage:'assets/flat-garden.webp',
   featureSideImage:'assets/flat-waterfront.webp',
-  featureArticleId:'story-afa',
+  featureArticleId:'story-garden',
   featureBadgeZh:'好的事，在這裡發生。',
   featureBadgeEn:'Good things happen here.',
   featureBadgeSubZh:'人 · 社區 · 自然',
@@ -111,10 +111,12 @@ export function normalizeSite(input={}){
   out.categories=supplied.slice(0,12).map((item,index)=>{
     const fallback=base.categories[index%base.categories.length];
     const k=validKeys.has(item?.key)?item.key:fallback.key;
+    const rawZh=plain(item?.titleZh??fallback.titleZh,40);
+    const rawEn=plain(item?.titleEn??fallback.titleEn,40);
     return{
       key:k,
-      titleZh:plain(item?.titleZh??fallback.titleZh,40),
-      titleEn:plain(item?.titleEn??fallback.titleEn,40),
+      titleZh:k==='參與'&&rawZh==='參與'?'參與/回收':rawZh,
+      titleEn:k==='參與'&&rawEn==='Join'?'Join / Recycle':rawEn,
       subtitleZh:plain(item?.subtitleZh??fallback.subtitleZh,100),
       subtitleEn:plain(item?.subtitleEn??fallback.subtitleEn,100),
       image:image(item?.image)||fallback.image

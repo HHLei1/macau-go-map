@@ -301,46 +301,6 @@
       "img": "assets/catalog-99326dab-fa88-53e2-b29e-e3e90258cb85.webp"
     },
     {
-      "id": "catalog-19",
-      "row": 19,
-      "name": "長壽齋純素養生館（外賣）",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門盧九街容盧大街29B-地下B舖 Rua do Lu Cao, n. 29B, shop B",
-      "desc": "",
-      "hours": "週一至週日早上7:30至下午5:00",
-      "phone": "固定電話:28217627\n手機:62749241",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=365882806980579328",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.20298558061485,
-      "lng": 113.54446973973069,
-      "coordinateSource": "",
-      "img": "assets/catalog-3c628768-7cbf-55c7-85db-f82929f84f53.webp"
-    },
-    {
-      "id": "catalog-20",
-      "row": 20,
-      "name": "一方齋 （外賣店）One Vega",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門祐漢新村第四街68號地下E43, Rua Quatro do Bairro Iao Hon, n.º 68, R/C n.º E43, Macau",
-      "desc": "",
-      "hours": "週一至週日 早上6:00 至 晚上8:00",
-      "phone": "6.6817781E7",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=254249312093999104",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.210816182440407,
-      "lng": 113.54992038645688,
-      "coordinateSource": "",
-      "img": "assets/catalog-947f5c16-efca-539f-ae05-455eee814b93.webp"
-    },
-    {
       "id": "catalog-21",
       "row": 21,
       "name": "功德門素食 (南灣店)",
@@ -581,106 +541,6 @@
       "img": "assets/catalog-e30bad58-6fc4-5e06-bba3-ec55639555d2.webp"
     },
     {
-      "id": "catalog-35",
-      "row": 35,
-      "name": "普善齋（筷子基店）（外賣店）",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門筷子基飛喇士街81-101號聯薪廣埸地下（來來超級市場G號舖）, Rua do General Ivens Ferraz, n.º 81-101, Royal Supermerket, Shop G, Macau",
-      "desc": "",
-      "hours": "星期一至日 中午11:00 至 晚上10:00",
-      "phone": "+853 6398 6890",
-      "website": "https://www.facebook.com/pushanzhai",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.207705828995916,
-      "lng": 113.54418991370167,
-      "coordinateSource": "",
-      "img": "assets/catalog-83b4f2ea-93e5-5eee-9492-3587f2950230.webp"
-    },
-    {
-      "id": "catalog-36",
-      "row": 36,
-      "name": "普善齋（主教巷店）（外賣）",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門主教巷7號 永安大廈地下B座 Travessa do Bispo, n.º 7, Shop B",
-      "desc": "",
-      "hours": "星期日至星期五中午11:30至晚上8:30（星期六休息）",
-      "phone": "手機:68676830",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=432488567118237696",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.19415613746387,
-      "lng": 113.54148695042177,
-      "coordinateSource": "",
-      "img": "assets/catalog-cb85158f-9ef5-542b-b38c-5e60807d4ace.webp"
-    },
-    {
-      "id": "catalog-37",
-      "row": 37,
-      "name": "普善齋(皇朝店)(外賣店)",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門皇朝羅馬街151號恆基花園三座地下AL舖",
-      "desc": "",
-      "hours": "上午11:30-晚上8:30 (逢星期日休息)",
-      "phone": "手機:63287184",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=522383753167769600",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.18950725989852,
-      "lng": 113.5526092503154,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-38",
-      "row": 38,
-      "name": "普善齋（唯德店）（外賣）",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門黑沙環菜園街唯德花園第三座地下, Rua dos Hortelãos, Victor Garden, Ground Floor, Macau",
-      "desc": "",
-      "hours": "星期一至星期日 上午11:00至下午2:30、下午4:00至晚上8:00",
-      "phone": "手機:6328 7184",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=487599224905535488",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.211350474823675,
-      "lng": 113.55330941144831,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-39",
-      "row": 39,
-      "name": "吉祥草素食（下環店）（外賣店）",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門貨倉街 7A 穎豐大廈地下 (下環街市停車場出入口對面) , Rua dos Armazéns nº 7A, Macau",
-      "desc": "",
-      "hours": "全天營業",
-      "phone": "+853 6372 2631",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=262186582428094464",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.190736766639986,
-      "lng": 113.53432255707756,
-      "coordinateSource": "",
-      "img": "assets/catalog-d58670b2-ad4a-578c-a1dc-ccdc127f6393.webp"
-    },
-    {
       "id": "catalog-40",
       "row": 40,
       "name": "弘素食品生活館（素食材料店）",
@@ -717,46 +577,6 @@
       ],
       "lat": 22.210686305650665,
       "lng": 113.54517191398817,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-42",
-      "row": 42,
-      "name": "慧德緣 (外賣店) (下環街)",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門下環街(馬利奧餅店往前)",
-      "desc": "",
-      "hours": "週一至週日 早上約6:30至晚市完結",
-      "phone": "手機:63505631",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=999677475728396288",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.19021212228886,
-      "lng": 113.53494731569992,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-43",
-      "row": 43,
-      "name": "福慧小食 (外賣) (下環街)",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門下環街(日本城斜對面)",
-      "desc": "",
-      "hours": "一至週六 早市、午市及晚市",
-      "phone": "WeChat:meiting875063",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=999681035652304896",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.189645767777737,
-      "lng": 113.53456323219885,
       "coordinateSource": "",
       "img": ""
     },
@@ -921,26 +741,6 @@
       "img": "assets/catalog-bb31af75-fa6c-52fb-8245-edb06e0efaff.webp"
     },
     {
-      "id": "catalog-53",
-      "row": 53,
-      "name": "菩提素食館 Veggie Passion (海濱店)(外賣店)",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "黑沙環東北大馬路海濱花園第二座旁內巷 Avenida do Nordeste, Edf. Hoi Pan, block 2",
-      "desc": "",
-      "hours": "星期一至星期日上午10:30至晚上9:30 (如休息會在微訊群另行通知)",
-      "phone": "手機:63360639\nWeChat:veggie68090212",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=4517917644166307844",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.206773,
-      "lng": 113.554796,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
       "id": "catalog-54",
       "row": 54,
       "name": "愛地球素食",
@@ -979,26 +779,6 @@
       "lng": 113.54723999999999,
       "coordinateSource": "",
       "img": ""
-    },
-    {
-      "id": "catalog-56",
-      "row": 56,
-      "name": "淨系外賣店Just takeaway",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "融和靜樂文化空間 (西望洋巷32號 西望洋花園第十四座全幢), Travessa da Penha, Jardin da Penha, Block 14, Macau",
-      "desc": "",
-      "hours": "",
-      "phone": "手機:6661 6707",
-      "website": "https://www.facebook.com/profile.php?id=61552490736542",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.187798429465886,
-      "lng": 113.53471432459486,
-      "coordinateSource": "",
-      "img": "assets/catalog-20bc4794-4a48-5cb5-9e25-1b8894ba7143.webp"
     },
     {
       "id": "catalog-57",
@@ -1137,26 +917,6 @@
       ],
       "lat": 22.199193,
       "lng": 113.54831,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-67",
-      "row": 67,
-      "name": "森島選物 (Banbu Concept Store)",
-      "en": "Banbu Concept Store",
-      "cat": "買",
-      "area": "澳門半島",
-      "address": "黑沙環店：黑沙環中街411號廣福祥花園第8座地下DJ鋪12",
-      "desc": "成立於2018年的澳門在地生活選品概念店，引進臺灣“好日子 agooday”環保減塑用品、本地天然精油香氛及永續設計選物",
-      "hours": "黑沙環店：11:00–20:00",
-      "phone": "+853 6623 6189 / 6281 8321",
-      "website": "https://www.facebook.com/profile.php?id=100063733133554#",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.210679,
-      "lng": 113.55557,
       "coordinateSource": "",
       "img": ""
     },
@@ -1321,46 +1081,6 @@
       "img": ""
     },
     {
-      "id": "catalog-79",
-      "row": 79,
-      "name": "太陽專業清洗",
-      "en": "",
-      "cat": "修",
-      "area": "澳門半島",
-      "address": "下環店：下環鵝眉街7A-7B號柏雋大廈地下A/B座",
-      "desc": "提供鞋履波鞋及名牌手袋皮具的清洗消毒、除黴、補色翻新、更換配件、五金金屬電鍍，同時設有專業改衫服務（改短、精細補窿修補破洞、更換損壞拉鍊），以全面修護代替丟棄",
-      "hours": "高士德店：11:30–20:30（或12:00–21:00）",
-      "phone": "853 62347275 / 86 153 6379 7275",
-      "website": "https://sunnyproclean.com/",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.191143,
-      "lng": 113.535647,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-80",
-      "row": 80,
-      "name": "澳門快菲爾 Fifie （專業改衣服務）",
-      "en": "",
-      "cat": "修",
-      "area": "澳門半島",
-      "address": "工廈總部：罅些喇提督大馬路139號南益工業大廈9樓D座",
-      "desc": "消委會“誠信店”認證的西裝定製及專業改衣中心，提供舊衣尺寸修改、修補與版型調整服務，減少因不合身或局部破損造成的衣物浪費",
-      "hours": "週一、三至週日 12:00–20:00（逢週二及特定假期休息）",
-      "phone": "+853 6811 1039",
-      "website": "https://fifie.com.mo/category/19712",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.206592,
-      "lng": 113.544945,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
       "id": "catalog-81",
       "row": 81,
       "name": "澳門快菲爾 Fifie （專業改衣服務）",
@@ -1379,206 +1099,6 @@
       "lng": 113.545773,
       "coordinateSource": "",
       "img": ""
-    },
-    {
-      "id": "catalog-82",
-      "row": 82,
-      "name": "環保加Fun站（石排灣）",
-      "en": "",
-      "cat": "修",
-      "area": "路環",
-      "address": "路環和諧大馬路石排灣業興大廈第三座地下Ｃ鋪",
-      "desc": "境保護局定期在各區加Fun站免費舉辦動手的舊物升級再造工作坊",
-      "hours": "星期二至星期日， 10:00-13:00; 14:00-19:00 星期一及公眾假期休息",
-      "phone": "2853 2902",
-      "website": "https://www.dspa.gov.mo/ecofunweb/1station.aspx",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.130273,
-      "lng": 113.564487,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-83",
-      "row": 83,
-      "name": "環保加Fun站（青洲）",
-      "en": "",
-      "cat": "修",
-      "area": "澳門半島",
-      "address": "澳門青洲新馬路青洲社屋青雅樓地下A社會設施空間",
-      "desc": "境保護局定期在各區加Fun站免費舉辦動手的舊物升級再造工作坊",
-      "hours": "星期二至星期日， 10:00-13:00; 14:00-19:00 星期一及公眾假期休息",
-      "phone": "2856 2701",
-      "website": "https://www.dspa.gov.mo/ecofunweb/1station.aspx",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.212939,
-      "lng": 113.537958,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-84",
-      "row": 84,
-      "name": "環保加Fun站（佑漢）",
-      "en": "",
-      "cat": "修",
-      "area": "澳門半島",
-      "address": "澳門永寧街永寧廣場大廈地面層96號及100號地下",
-      "desc": "境保護局定期在各區加Fun站免費舉辦動手的舊物升級再造工作坊",
-      "hours": "星期二至星期日， 10:00-13:00; 14:00-19:00 星期一及公眾假期休息",
-      "phone": "2832 9364",
-      "website": "https://www.dspa.gov.mo/ecofunweb/1station.aspx",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.212761,
-      "lng": 113.553242,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-85",
-      "row": 85,
-      "name": "環保加Fun站（下環）",
-      "en": "",
-      "cat": "修",
-      "area": "澳門半島",
-      "address": "澳門鵝眉街6-6A號怡景臺花園大廈地下及M層",
-      "desc": "境保護局定期在各區加Fun站免費舉辦動手的舊物升級再造工作坊",
-      "hours": "星期二至星期日， 10:00-13:00; 14:00-19:00 星期一及公眾假期休息",
-      "phone": "2855 2071",
-      "website": "https://www.dspa.gov.mo/ecofunweb/1station.aspx",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.191411,
-      "lng": 113.535873,
-      "coordinateSource": "",
-      "img": "assets/catalog-cae588a5-0c6d-5624-a584-8380a4a335c0.webp"
-    },
-    {
-      "id": "catalog-86",
-      "row": 86,
-      "name": "環保加Fun站（黑橋）",
-      "en": "",
-      "cat": "修",
-      "area": "氹仔",
-      "address": "氹仔黑橋街平民新村第11座115號BD地下",
-      "desc": "境保護局定期在各區加Fun站免費舉辦動手的舊物升級再造工作坊",
-      "hours": "星期二至星期日， 10:00-13:00; 14:00-19:00 星期一及公眾假期休息",
-      "phone": "2856 6054",
-      "website": "https://www.dspa.gov.mo/ecofunweb/1station.aspx",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.154939,
-      "lng": 113.555461,
-      "coordinateSource": "",
-      "img": "assets/catalog-81cf2cb1-2123-5c15-a43f-961c979e9459.webp"
-    },
-    {
-      "id": "catalog-87",
-      "row": 87,
-      "name": "環保加Fun站（望廈）",
-      "en": "",
-      "cat": "修",
-      "area": "澳門半島",
-      "address": "澳門俾利喇街望廈社屋望德樓一樓D社會設施 （激成工業中心第三期對面，樓梯或電梯上1樓）",
-      "desc": "境保護局定期在各區加Fun站免費舉辦動手的舊物升級再造工作坊",
-      "hours": "星期二至星期日， 10:00-13:00; 14:00-19:00 星期一及公眾假期休息",
-      "phone": "2857 1901",
-      "website": "https://www.dspa.gov.mo/ecofunweb/1station.aspx",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.207206,
-      "lng": 113.551293,
-      "coordinateSource": "",
-      "img": "assets/catalog-c89b882f-3972-5256-bc0a-901d8ffd26b2.webp"
-    },
-    {
-      "id": "catalog-88",
-      "row": 88,
-      "name": "環保加Fun站（巴波沙）",
-      "en": "",
-      "cat": "修",
-      "area": "澳門半島",
-      "address": "澳門關閘馬路台山平民新村A座地下11號及12號商鋪",
-      "desc": "境保護局定期在各區加Fun站免費舉辦動手的舊物升級再造工作坊",
-      "hours": "星期二至星期日， 10:00-13:00; 14:00-19:00 星期一及公眾假期休息",
-      "phone": "2845 5520",
-      "website": "https://www.dspa.gov.mo/ecofunweb/1station.aspx",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.212096,
-      "lng": 113.548204,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-89",
-      "row": 89,
-      "name": "環保加Fun站（官也街）",
-      "en": "",
-      "cat": "修",
-      "area": "氹仔",
-      "address": "氹仔告利雅施利華街25號地下",
-      "desc": "境保護局定期在各區加Fun站免費舉辦動手的舊物升級再造工作坊",
-      "hours": "星期二至星期日， 10:00-13:00; 14:00-19:00 星期一及公眾假期休息",
-      "phone": "2856 3743",
-      "website": "https://www.dspa.gov.mo/ecofunweb/1station.aspx",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.15288,
-      "lng": 113.55675,
-      "coordinateSource": "",
-      "img": "assets/catalog-6486d7c4-fe54-53b3-aa64-1f421664fbbf.webp"
-    },
-    {
-      "id": "catalog-90",
-      "row": 90,
-      "name": "環保加Fun站（林茂塘)",
-      "en": "",
-      "cat": "修",
-      "area": "澳門半島",
-      "address": "澳門林茂海邊大馬路雨水箱涵排水口臨時污水處理設施地下",
-      "desc": "境保護局定期在各區加Fun站免費舉辦動手的舊物升級再造工作坊",
-      "hours": "星期二至星期日， 10:00-13:00; 14:00-19:00 星期一及公眾假期休息",
-      "phone": "2884 4298",
-      "website": "https://www.dspa.gov.mo/ecofunweb/1station.aspx",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.203376,
-      "lng": 113.537516,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-91",
-      "row": 91,
-      "name": "環保加Fun站（慕拉士）",
-      "en": "",
-      "cat": "修",
-      "area": "澳門半島",
-      "address": "慕拉士大馬路望廈社屋-望信樓第1座地下G",
-      "desc": "境保護局定期在各區加Fun站免費舉辦動手的舊物升級再造工作坊",
-      "hours": "星期二至星期日， 10:00-13:00; 14:00-19:00 星期一及公眾假期休息",
-      "phone": "2883 7947",
-      "website": "https://www.dspa.gov.mo/ecofunweb/1station.aspx",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.20459,
-      "lng": 113.554585,
-      "coordinateSource": "",
-      "img": "assets/catalog-6e9322ca-9730-56f9-92b7-e28e95fe9f04.webp"
     },
     {
       "id": "catalog-92",
@@ -2697,24 +2217,6 @@
       "img": "assets/catalog-118c99d2-0d56-5366-ad97-3e2bde2c6099.webp"
     },
     {
-      "id": "catalog-153",
-      "row": 153,
-      "name": "魯班先師木工藝陳列館 （傳統木工工藝及體驗工作坊）",
-      "en": "",
-      "cat": "學",
-      "area": "澳門半島",
-      "address": "庇山耶街39–41號之間",
-      "desc": "位於1840年建立的上架行會館內，展示大型魯班鎖及80餘件傳統木器，傳承傳統木工與修物智慧；陳列館樓上每月定期舉辦“木工體驗工作坊”，市民可提前透過文化局報名參與",
-      "hours": "週一、二、四至日 10:00–18:00（逢週三休館，公眾假期照常開放；週末及假期 11:00、15:00 設駐場導賞）",
-      "phone": "+853 8399 6699",
-      "website": "https://www.icm.gov.mo/cn/LuBan",
-      "tags": [],
-      "lat": 22.195465816282677,
-      "lng": 113.53885559340279,
-      "coordinateSource": "",
-      "img": "assets/catalog-0e847fbe-c7d9-58f2-9015-d7ed6d1a7268.webp"
-    },
-    {
       "id": "catalog-154",
       "row": 154,
       "name": "澳門樂施會“良食校園”教育項目",
@@ -3145,24 +2647,58 @@
       "img": "assets/catalog-6e9322ca-9730-56f9-92b7-e28e95fe9f04.webp"
     },
     {
-      "id": "catalog-259",
-      "row": 259,
-      "name": "欣悅展能藝術工作室Happy Art Studio",
-      "en": "",
-      "cat": "參與",
-      "area": "",
-      "address": "",
-      "desc": "",
-      "hours": "",
-      "phone": "",
-      "website": "https://www.facebook.com/studio.happyart",
+      "id": "school-ricci",
+      "name": "利瑪竇中學",
+      "en": "Colégio Mateus Ricci",
+      "cat": "學",
+      "area": "澳門半島",
+      "address": "澳門大三巴巷1號A（中小學部）",
+      "address_en": "Travessa de S. Paulo 1A, Macau",
+      "lat": 22.19644,
+      "lng": 113.541288,
       "tags": [
-        "社區"
+        "社區",
+        "青年"
       ],
-      "lat": null,
-      "lng": null,
-      "coordinateSource": "",
-      "img": ""
+      "desc": "澳門積極推動綠色校園與可持續發展教育的學校，曾獲環境保護局頒發「綠色學校傑出表現獎」，並定期舉辦減碳講座與無痕山林戶外環保學習活動。",
+      "desc_en": "A Macau school recognised with the Green School Outstanding Performance Award, actively promoting low-carbon learning and Leave No Trace outdoor environmental education.",
+      "story": "",
+      "story_en": "",
+      "hours": "",
+      "hours_en": "",
+      "phone": "+853 2896 5344",
+      "website": "https://www.ricci.edu.mo",
+      "img": "assets/school-ricci.jpg",
+      "status": "published",
+      "created_at": "2026-12-14T02:42:00.000Z",
+      "updated_at": "2026-12-14T02:42:00.000Z"
+    },
+    {
+      "id": "school-estrela",
+      "name": "海星中學",
+      "en": "Escola Estrela do Mar",
+      "cat": "學",
+      "area": "澳門半島",
+      "address": "澳門高樓街36號",
+      "address_en": "Rua do Padre António 36, Macau",
+      "lat": 22.189182,
+      "lng": 113.535051,
+      "tags": [
+        "社區",
+        "青年"
+      ],
+      "desc": "位於澳門高樓街的傳統學校，重視全人與公民環保教育，透過實地考察本地環保設施及生活化減廢活動，引導學生從日常實踐綠色校園與資源回收。",
+      "desc_en": "A historic school on Rua do Padre António promoting everyday environmental awareness, waste-reduction habits and field visits to local eco-facilities.",
+      "story": "",
+      "story_en": "",
+      "hours": "",
+      "hours_en": "",
+      "phone": "+853 2897 6464",
+      "website": "https://edm.edu.mo",
+      "img": "assets/school-estrela.jpg",
+      "status": "published",
+      "created_at": "2026-12-14T02:42:00.000Z",
+      "updated_at": "2026-12-14T02:42:00.000Z"
     }
   ],
   "routes": [],

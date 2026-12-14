@@ -190,6 +190,7 @@ h1,h2,h3,p{margin-top:0}
 .cat-count{padding:6px 12px;border-radius:99px;background:rgba(0,0,0,.45);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.16);font-weight:600;font-size:12px;white-space:nowrap;opacity:0;transform:translateY(-6px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
 .cat-body{position:absolute;left:22px;right:22px;bottom:22px;display:grid;gap:2px}
 .cat-body strong{font:700 clamp(30px,2.8vw,44px)/1.08 var(--serif);letter-spacing:-.02em}
+.cat-card--long .cat-body strong{font-size:clamp(22px,1.85vw,30px);line-height:1.18}
 .cat-body small{font:600 11px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.72)}
 .cat-body em{max-height:0;overflow:hidden;font-style:normal;font-size:14.5px;color:rgba(255,255,255,.88);opacity:0;transition:max-height .55s var(--ease),opacity .45s var(--ease),margin .55s var(--ease)}
 .cat-go{position:absolute;right:20px;bottom:22px;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--ink);transform:scale(0);transition:transform .45s var(--ease),background .3s}
