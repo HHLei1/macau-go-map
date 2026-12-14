@@ -321,26 +321,6 @@
       "img": ""
     },
     {
-      "id": "catalog-22",
-      "row": 22,
-      "name": "培德素食 （外賣店）Pui Dak",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門永安街8號信託花園（金成閣）地下, Rua da Paz, n.º 8, Son Tok Garden, Kam Seng Court, R/C, Macau",
-      "desc": "",
-      "hours": "星期一至日 上午6：30至晚上8：00",
-      "phone": "手機:6212 2417\n手機:6669 2636",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=254310789765140480",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.212630130674743,
-      "lng": 113.55047168360052,
-      "coordinateSource": "",
-      "img": "assets/catalog-3898d5cb-14a1-5b4f-8a36-117e2485f459.webp"
-    },
-    {
       "id": "catalog-23",
       "row": 23,
       "name": "吉祥素食專門店 （素食材料店）",
