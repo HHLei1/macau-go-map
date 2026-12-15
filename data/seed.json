@@ -358,7 +358,7 @@
       "lat": 22.194833,
       "lng": 113.54234,
       "coordinateSource": "",
-      "img": "assets/catalog-f62e73d9-327c-5a8d-9866-0f14b6c0cc27.webp"
+      "img": "assets/place-concepth.jpg"
     },
     {
       "id": "catalog-26",
@@ -658,7 +658,7 @@
       "lat": 22.190703978019382,
       "lng": 113.55167808501928,
       "coordinateSource": "",
-      "img": "assets/catalog-0d621527-8c49-58d7-b611-408ce9b5acc8.webp"
+      "img": "assets/catalog-0d621527-8c49-58d7-b611-408ce9b5acc8.webp\nassets/place-woodlands-1.jpg\nassets/place-woodlands-2.jpg\nassets/place-woodlands-3.jpg\nassets/place-woodlands-4.jpg\nassets/place-woodlands-5.jpg\nassets/place-woodlands-6.jpg"
     },
     {
       "id": "catalog-52",
@@ -738,7 +738,7 @@
       "lat": 22.194609551210124,
       "lng": 113.54561829384517,
       "coordinateSource": "",
-      "img": "assets/catalog-05410378-f5ec-541c-96ec-266239f88bdf.webp"
+      "img": "assets/catalog-05410378-f5ec-541c-96ec-266239f88bdf.webp\nassets/place-friendsucankeep-1.jpg"
     },
     {
       "id": "catalog-58",
@@ -2172,7 +2172,8 @@
       "lat": 22.189297,
       "lng": 113.551238,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-oxfam-1.jpg\nassets/place-oxfam-2.jpg",
+      "hours_en": "Mon–Fri 09:00 - 13:00, 14:00 - 18:00 (Closed on weekends & public holidays)"
     },
     {
       "id": "catalog-155",
@@ -2305,26 +2306,6 @@
       ],
       "lat": 22.201854,
       "lng": 113.551821,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-167",
-      "row": 167,
-      "name": "澳門綠色環境保護協會",
-      "en": "",
-      "cat": "參與",
-      "area": "澳門半島",
-      "address": "澳門宋玉生廣場748號公園大道第一座2樓D座",
-      "desc": "成立於2007年（主席爲倫永燊教授），以教育推行環境保護工作爲宗旨，積極推動澳門市民在各自崗位上參與人與環境和諧共存及可持續發展。",
-      "hours": "星期一至星期五：9：00~17：30\n\n逢星期六：9：00~13：00",
-      "phone": "2848 2323",
-      "website": "http://www.gepam.org.mo/",
-      "tags": [
-        "社區"
-      ],
-      "lat": 22.193334,
-      "lng": 113.549439,
       "coordinateSource": "",
       "img": ""
     },
