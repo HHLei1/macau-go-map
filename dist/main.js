@@ -54,7 +54,8 @@ const T=()=>state.lang==='en'?en:zh;
 const tx=(zhText,enText)=>state.lang==='en'?enText:zhText;
 const loc=(item,key,englishKey=`${key}_en`)=>state.lang==='en'?(item?.[englishKey]||item?.[key]||''):(item?.[key]||'');
 const S=key=>state.site[`${key}${state.lang==='en'?'En':'Zh'}`]||state.site[`${key}Zh`]||'';
-const imagePath=v=>v||'assets/flat-waterfront.webp';
+const imagePath=v=>String(v||'').split(/\r?\n/).map(s=>s.trim()).find(Boolean)||'assets/flat-waterfront.webp';
+const placeImages=p=>String(p?.img||'').split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
 const navKeys=['home','map','routes','stories','contribute','about'];
 const reducedMotion=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pad2=n=>String(n).padStart(2,'0');
@@ -397,8 +398,21 @@ function mapPage({fit=false}={}){
 }
 function placePhoto(p,{className='',decorative=false}={}){
  const classAttr=className?` class="${className}"`:'';
- if(p.img)return `<img${classAttr}${decorative?' loading="lazy"':''} src="${esc(p.img)}" alt="${decorative?'':esc(loc(p,'name','en'))}">`;
+ const first=placeImages(p)[0];
+ if(first)return `<img${classAttr}${decorative?' loading="lazy"':''} src="${esc(first)}" alt="${decorative?'':esc(loc(p,'name','en'))}">`;
  return `<span class="place-photo-missing ${className}">${categoryArtwork(p.cat,34)}<small>${tx('暫無實景照片','Photo coming soon')}</small></span>`;
+}
+function placeGallery(p){
+ const imgs=placeImages(p);
+ if(imgs.length<=1)return placePhoto(p);
+ const alt=esc(loc(p,'name','en'));
+ return `<div class="place-gallery" data-place-gallery>
+  <div class="place-gallery-stage">
+   <img class="place-gallery-main" id="place-gallery-main" src="${esc(imgs[0])}" alt="${alt}">
+   <span class="place-gallery-count" id="place-gallery-count">1 / ${imgs.length}</span>
+  </div>
+  <div class="place-thumbs" role="tablist" aria-label="${tx('地點圖片切換','Place photos')}">${imgs.map((src,i)=>`<button type="button" class="place-thumb ${i===0?'active':''}" data-place-thumb="${esc(src)}" data-thumb-idx="${i+1}" data-thumb-total="${imgs.length}" aria-label="${tx(`第 ${i+1} 張圖片`,`Photo ${i+1}`)}" aria-selected="${i===0}"><img src="${esc(src)}" alt="" loading="lazy"></button>`).join('')}</div>
+ </div>`;
 }
 function placeCard(p){return `<a class="place-card" href="#place/${encodeURIComponent(p.id)}" data-place-card="${esc(p.id)}" style="--pin-color:${mapPinArtwork[p.cat]?.[0]||'#28CD41'}">${placePhoto(p,{decorative:true})}<div><small><i class="dot"></i>${esc(mapLabel(p.cat))} · ${esc(mapLabel(p.area))}</small><h3>${esc(loc(p,'name','en'))}</h3><p>${esc(loc(p,'desc','desc_en'))}</p>${p.tags?.length?`<span class="card-tags">${p.tags.map(t=>`<i>${esc(mapLabel(t))}</i>`).join('')}</span>`:''}</div><span class="card-arrow">${I('arrow',16)}</span></a>`}
 function mapPlaceContent(p){const c=mapCategories[p.cat]||mapCategories['去'];return `<button class="map-place-close" data-action="close-map-place" aria-label="${tx('關閉地點資訊','Close place details')}">${I('close',18)}</button><div class="map-place-content">${placePhoto(p,{className:'map-place-photo'})}<div class="map-place-body"><div class="map-place-meta"><span class="map-place-category" style="--category-color:${c.color}">${categoryArtwork(p.cat,15)} ${esc(mapLabel(p.cat))}</span><span>${esc(mapLabel(p.area))}</span></div><h2>${esc(loc(p,'name','en'))}</h2><p class="map-place-address">${I('pin',16)}<span>${esc(loc(p,'address','address_en'))}</span></p><p class="map-place-description">${esc(loc(p,'desc','desc_en'))}</p>${p.tags?.length?`<div class="map-place-tags">${p.tags.map(t=>`<span>${esc(mapLabel(t))}</span>`).join('')}</div>`:''}<a class="map-place-link" href="#place/${encodeURIComponent(p.id)}">${tx('認識這個地方','Discover this place')} ${I('arrow',17)}</a></div></div>`}
@@ -523,7 +537,7 @@ function placePage(){
  const nearby=state.places.filter(x=>x.id!==p.id&&x.cat===p.cat&&x.area===p.area&&x.img).slice(0,3);
  layout(`<main class="detail-page place-detail" style="--c:${color}">${detailNav(backHref,backLabel)}
  <section class="container place-hero">
-  <div class="place-media" data-reveal>${placePhoto(p)}</div>
+  <div class="place-media" data-reveal>${placeGallery(p)}</div>
   <div class="place-summary" data-reveal style="--i:1">
    <p class="detail-category"><span class="dot"></span>${esc(mapLabel(p.cat))}${p.area?` · ${esc(mapLabel(p.area))}`:''}</p>
    <h1>${esc(loc(p,'name','en'))}</h1>
@@ -680,6 +694,8 @@ document.addEventListener('mouseover',e=>{const card=e.target.closest('[data-pla
 document.addEventListener('click',e=>{
  const expCard=e.target.closest('[data-exp-idx]');
  if(expCard){openExpModal(Number(expCard.dataset.expIdx));return}
+ const thumb=e.target.closest('[data-place-thumb]');
+ if(thumb){const g=thumb.closest('[data-place-gallery]'),main=$('#place-gallery-main',g),cnt=$('#place-gallery-count',g);if(main)main.src=thumb.dataset.placeThumb;if(cnt)cnt.textContent=`${thumb.dataset.thumbIdx} / ${thumb.dataset.thumbTotal}`;$$('[data-place-thumb]',g).forEach(b=>{const on=b===thumb;b.classList.toggle('active',on);b.setAttribute('aria-selected',String(on))});return}
  if(e.target.id==='exp-modal'){closeExpModal();return}
  const a=e.target.closest('[data-action]'),f=e.target.closest('[data-filter]'),v=e.target.closest('[data-view]'),q=e.target.closest('[data-quick]'),card=e.target.closest('.map-with-sheet [data-place-card]');
  if(card&&!e.metaKey&&!e.ctrlKey&&focusPlaceOnMap(card.dataset.placeCard)){e.preventDefault();return}

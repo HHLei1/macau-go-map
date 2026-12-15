@@ -301,26 +301,6 @@
       "img": "assets/catalog-99326dab-fa88-53e2-b29e-e3e90258cb85.webp"
     },
     {
-      "id": "catalog-21",
-      "row": 21,
-      "name": "功德門素食 (南灣店)",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門羅保博士街5號立興大廈地下A1-A2室, Rua do Dr. Pedro José Lobo n.º 5, A1-A2, Macau",
-      "desc": "",
-      "hours": "週一至週日 早上7:30-下午5:30",
-      "phone": "2.8256363E7",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=254305250024886272",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.19186779581759,
-      "lng": 113.54087842823296,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
       "id": "catalog-23",
       "row": 23,
       "name": "吉祥素食專門店 （素食材料店）",
@@ -418,7 +398,7 @@
       "lat": 22.18858013762559,
       "lng": 113.53238910428414,
       "coordinateSource": "",
-      "img": "assets/catalog-50a6b98e-a677-5456-aee8-6542e6d2ada2.webp"
+      "img": "assets/catalog-50a6b98e-a677-5456-aee8-6542e6d2ada2.webp\nassets/place-shangshan-1.jpg\nassets/place-shangshan-2.jpg"
     },
     {
       "id": "catalog-29",
@@ -519,26 +499,6 @@
       "lng": 113.53812406873385,
       "coordinateSource": "",
       "img": "assets/catalog-e30bad58-6fc4-5e06-bba3-ec55639555d2.webp"
-    },
-    {
-      "id": "catalog-40",
-      "row": 40,
-      "name": "弘素食品生活館（素食材料店）",
-      "en": "",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門航海學校街150號豐順新村第二座地下",
-      "desc": "",
-      "hours": "上午8點至晚上8點",
-      "phone": "手機:66896619\n手機:+86 15920791419",
-      "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=262723112062160896",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.188466009004248,
-      "lng": 113.531205621021,
-      "coordinateSource": "",
-      "img": "assets/catalog-d8a79109-78d6-5003-ac50-6b46f36f74d5.webp"
     },
     {
       "id": "catalog-41",
@@ -2233,24 +2193,6 @@
       "img": ""
     },
     {
-      "id": "catalog-156",
-      "row": 156,
-      "name": "澳門明愛凱暉生命教育資源中心",
-      "en": "",
-      "cat": "學",
-      "area": "澳門半島",
-      "address": "澳門半島明愛服務點",
-      "desc": "結合生命教育與環境保護，曾舉辦“綠源手作坊 DIY飲料提袋”等社區減塑手作活動",
-      "hours": "按中心活動排期開放",
-      "phone": "查詢電話：+853 2893 0362 / 2893 4109",
-      "website": "https://www.caritas.org.mo",
-      "tags": [],
-      "lat": 22.190497,
-      "lng": 113.533017,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
       "id": "catalog-157",
       "row": 157,
       "name": "石排灣自然教育中心",
@@ -2327,26 +2269,6 @@
       "img": ""
     },
     {
-      "id": "catalog-164",
-      "row": 164,
-      "name": "綠色未來 (Green Future Macau)",
-      "en": "Green Future Macau",
-      "cat": "參與",
-      "area": "澳門半島",
-      "address": "媽閣街6A",
-      "desc": "成立於2012年中的代表性青年環保社團，主要面向15至30歲青年，團隊涵蓋環境科學、公共衛生、生物資源及社工等跨界在職人士，致力於推動環保文化融入日常。",
-      "hours": "依具體社區環保活動、攝影比賽及自然閱讀課程時間開放",
-      "phone": "",
-      "website": "https://www.facebook.com/greenfuturemo",
-      "tags": [
-        "社區"
-      ],
-      "lat": 22.188532,
-      "lng": 113.534711,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
       "id": "catalog-165",
       "row": 165,
       "name": "澳門環保志願者協會",
@@ -2403,26 +2325,6 @@
       ],
       "lat": 22.193334,
       "lng": 113.549439,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-168",
-      "row": 168,
-      "name": "澳門綠色環境學會 (GEI)",
-      "en": "GEI",
-      "cat": "參與",
-      "area": "澳門半島",
-      "address": "澳門半島：三層樓街14號美泰大廈A鋪",
-      "desc": "致力於促進環境保護、普及市民環保知識及教育，並積極引進及推廣高科技環保技術和產品的學術社團。",
-      "hours": "",
-      "phone": "+853 2871 7919",
-      "website": "https://www.geimo.org/",
-      "tags": [
-        "社區"
-      ],
-      "lat": 22.192523,
-      "lng": 113.536279,
       "coordinateSource": "",
       "img": ""
     },
@@ -2679,6 +2581,86 @@
       "status": "published",
       "created_at": "2026-12-14T02:42:00.000Z",
       "updated_at": "2026-12-14T02:42:00.000Z"
+    },
+    {
+      "id": "place-ruyizhai-banqian",
+      "name": "澳門儒意齋板前素食料理",
+      "en": "Macau Yu Yee Chai — Counter-seated Vegetarian Restaurant",
+      "cat": "食",
+      "area": "澳門半島",
+      "address": "澳門羅保博士街5號立興大廈地下A1-A2室, Rua do Dr. Pedro José Lobo n.º 5, A1-A2, Macau",
+      "address_en": "Rua do Dr. Pedro José Lobo n.º 5, A1-A2, Macau",
+      "lat": 22.191868,
+      "lng": 113.540878,
+      "tags": [
+        "食物"
+      ],
+      "desc": "位於澳門南灣羅保博士街的一家板前素食料理小店，主打溫暖精緻的素食料理。",
+      "desc_en": "A warm counter-seated vegetarian restaurant on Rua do Dr. Pedro José Lobo in Nam Van, Macau.",
+      "story": "",
+      "story_en": "",
+      "hours": "09:00 - 21:00（逢星期日休息）",
+      "hours_en": "09:00 - 21:00 (Closed on Sundays)",
+      "phone": "",
+      "website": "",
+      "img": "assets/place-ruyizhai-banqian-1.jpg\nassets/place-ruyizhai-banqian-2.jpg",
+      "status": "published",
+      "created_at": "2026-12-15T04:01:00.000Z",
+      "updated_at": "2026-12-15T04:01:00.000Z"
+    },
+    {
+      "id": "place-chengcheng",
+      "name": "晶晶改衫",
+      "en": "Quinquilharia Cheng Cheng (Clothing Alteration & Repair)",
+      "cat": "修",
+      "area": "澳門半島",
+      "address": "澳門小販巷7-A號地舖",
+      "address_en": "Travessa dos Vendilhões 7-A, R/C, Macau",
+      "lat": 22.189844,
+      "lng": 113.533827,
+      "tags": [
+        "重用",
+        "社區"
+      ],
+      "desc": "下環街坊改衣及修補老店（晶晶服裝百貨），經營百貨、鈒骨與修補，改衣、改褲約 20–25 元。",
+      "desc_en": "Neighbourhood tailoring and clothing repair shop in Barra offering hemming, overlocking and alterations (around MOP 20–25 for shirts and trousers).",
+      "story": "",
+      "story_en": "",
+      "hours": "09:30 - 13:00、14:30 - 18:30",
+      "hours_en": "09:30 - 13:00, 14:30 - 18:30",
+      "phone": "+853 2896 6605",
+      "website": "",
+      "img": "assets/place-chengcheng-1.jpg\nassets/place-chengcheng-2.jpg",
+      "status": "published",
+      "created_at": "2026-12-15T04:08:00.000Z",
+      "updated_at": "2026-12-15T04:08:00.000Z"
+    },
+    {
+      "id": "place-chunsek",
+      "name": "鑽石電業行",
+      "en": "Artigos Eléctricos Chun Sek (Appliance Repair)",
+      "cat": "修",
+      "area": "澳門半島",
+      "address": "澳門小販巷13號地舖",
+      "address_en": "Travessa dos Vendilhões 13, R/C, Macau",
+      "lat": 22.18993,
+      "lng": 113.53396,
+      "tags": [
+        "重用",
+        "社區"
+      ],
+      "desc": "下環街坊電器維修及水電工程老店，提供洗衣機、雪櫃、冷氣機、電視機及各類家用電器修理與零件服務。",
+      "desc_en": "Neighbourhood electrical and appliance repair shop in Barra servicing washing machines, fridges, air conditioners, fans and household electronics.",
+      "story": "",
+      "story_en": "",
+      "hours": "",
+      "hours_en": "",
+      "phone": "+853 2859 5156",
+      "website": "",
+      "img": "assets/place-chunsek.jpg",
+      "status": "published",
+      "created_at": "2026-12-15T04:10:00.000Z",
+      "updated_at": "2026-12-15T04:10:00.000Z"
     }
   ],
   "routes": [],
