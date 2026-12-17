@@ -78,7 +78,7 @@
       "lat": 22.194577172749984,
       "lng": 113.53961648893349,
       "coordinateSource": "",
-      "img": "assets/catalog-1c9da1d1-f00a-55ba-b3b1-f41f4dd86c30.webp"
+      "img": "assets/place-tingting-1.jpg\nassets/place-tingting-2.jpg\nassets/place-tingting-3.jpg"
     },
     {
       "id": "catalog-8",
@@ -298,7 +298,7 @@
       "lat": 22.19739435439774,
       "lng": 113.53743580342092,
       "coordinateSource": "",
-      "img": "assets/catalog-99326dab-fa88-53e2-b29e-e3e90258cb85.webp"
+      "img": "assets/place-houkouchon-1.jpg\nassets/place-houkouchon-2.jpg"
     },
     {
       "id": "catalog-23",
@@ -498,7 +498,7 @@
       "lat": 22.194197167434105,
       "lng": 113.53812406873385,
       "coordinateSource": "",
-      "img": "assets/catalog-e30bad58-6fc4-5e06-bba3-ec55639555d2.webp"
+      "img": "assets/place-xinjingjin-1.jpg\nassets/place-xinjingjin-2.jpg\nassets/place-xinjingjin-3.jpg"
     },
     {
       "id": "catalog-41",
@@ -538,7 +538,7 @@
       "lat": 22.196412787368605,
       "lng": 113.53981893127013,
       "coordinateSource": "",
-      "img": "assets/catalog-9bd5a5a3-4680-5a5e-818c-c9f08d4ec5d6.webp"
+      "img": "assets/place-aixin-1.jpg\nassets/place-aixin-2.jpg\nassets/place-aixin-3.jpg"
     },
     {
       "id": "catalog-45",
@@ -618,7 +618,7 @@
       "lat": 22.19824452316983,
       "lng": 113.53912869153582,
       "coordinateSource": "",
-      "img": "assets/catalog-6c12de9a-f8e2-57bd-bce8-19eca21d1136.webp"
+      "img": "assets/place-puffin.jpg"
     },
     {
       "id": "catalog-49",
@@ -861,26 +861,6 @@
       "img": ""
     },
     {
-      "id": "catalog-68",
-      "row": 68,
-      "name": "Hi Organic 好有機生活用品店",
-      "en": "",
-      "cat": "買",
-      "area": "澳門半島",
-      "address": "大炮台斜巷27B號豪富樓地下B座（星光書店斜路對面）",
-      "desc": "主營國際認證有機個人護理品、無公害食品及環保生活用具，店內同步發售 Stojo 伸縮咖啡杯、LexnGo 伸縮飯盒及 Rolleat 食物袋",
-      "hours": "週一 14:30–20:30；週二至週日 13:00–20:30",
-      "phone": "+853 6386 3793",
-      "website": "https://www.facebook.com/Hiorganicstore",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.195469,
-      "lng": 113.54294,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
       "id": "catalog-69",
       "row": 69,
       "name": "喜悅市場社會企業",
@@ -985,7 +965,7 @@
       "row": 77,
       "name": "澳門扶康會——創藝工房",
       "en": "",
-      "cat": "修",
+      "cat": "參與",
       "area": "澳門半島",
       "address": "十月初五日街135-A號新發大廈地下A座 / 黑沙環巷8號發利工業大廈6BB座",
       "desc": "藉由藝術創作令殘疾人士可以展現出創意，激發他們的潛能，同時亦可表達到自身的情感及抒發情緒。以表達性藝術治療為基礎，即使是同一媒介，在不同殘疾人士的創作上，皆能以不同的面貌呈現，因此每個藝術作品都是獨一無二的。通過由殘疾人士製作的藝術產品直接與市民接觸，讓產品作為宣傳及推廣的媒介，為社會注入殘疾人士對文創的支持和力量，同時亦可令大眾更瞭解殘疾人士，讓大眾能從藝術的角度，加深對他們在展能藝術上的認同和了解，從而建立出一個共融的社會。",
@@ -998,7 +978,7 @@
       "lat": 22.196395,
       "lng": 113.537626,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-fuhong-creative-1.jpg\nassets/place-fuhong-creative-2.jpg"
     },
     {
       "id": "catalog-78",
@@ -2642,6 +2622,32 @@
       "status": "published",
       "created_at": "2026-12-15T04:10:00.000Z",
       "updated_at": "2026-12-15T04:10:00.000Z"
+    },
+    {
+      "id": "place-cihang",
+      "name": "慈航健康素食",
+      "en": "Chi Hong Kin Hong Sousek (Vegetarian Store & Food)",
+      "cat": "食",
+      "area": "澳門半島",
+      "address": "澳門新馬路關前正街60號地舖",
+      "address_en": "Rua dos Ervanários 60, R/C, Macau",
+      "lat": 22.195933,
+      "lng": 113.540001,
+      "tags": [
+        "食物"
+      ],
+      "desc": "位於新馬路關前正街的街坊健康素食士多，提供各類素食食材與健康素食品。",
+      "desc_en": "Neighbourhood vegetarian food store on Rua dos Ervanários near Avenida de Almeida Ribeiro.",
+      "story": "",
+      "story_en": "",
+      "hours": "",
+      "hours_en": "",
+      "phone": "",
+      "website": "",
+      "img": "assets/place-cihang.jpg",
+      "status": "published",
+      "created_at": "2026-12-16T03:23:00.000Z",
+      "updated_at": "2026-12-16T03:23:00.000Z"
     }
   ],
   "routes": [],
