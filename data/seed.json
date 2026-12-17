@@ -38,7 +38,7 @@
       "lat": 22.195593019149428,
       "lng": 113.54428885973921,
       "coordinateSource": "",
-      "img": "assets/catalog-ae6b9384-5ade-54f1-9b9a-ea9d028da25a.webp"
+      "img": "assets/place-chakra.jpg"
     },
     {
       "id": "catalog-6",
@@ -158,7 +158,7 @@
       "lat": 22.200632287373978,
       "lng": 113.54432186720678,
       "coordinateSource": "https://www.openstreetmap.org/node/13805753288",
-      "img": "assets/catalog-112f663c-aa6a-5bac-b674-8298726aef67.webp"
+      "img": "assets/place-love-veggie-liansheng.jpg"
     },
     {
       "id": "catalog-12",
@@ -178,7 +178,7 @@
       "lat": 22.200415372504484,
       "lng": 113.5465156217989,
       "coordinateSource": "",
-      "img": "assets/catalog-9c3cb22e-f8cb-5014-8efc-6002f5b354ef.webp"
+      "img": "assets/place-shencheng-1.jpg\nassets/place-shencheng-2.jpg"
     },
     {
       "id": "catalog-13",
@@ -669,7 +669,7 @@
       "area": "澳門半島",
       "address": "澳門柯利維喇街66-66A號成裕大廈地下, Rua de Marques de Oliveira, n.º 66-66A, Edf. Seng Yue, R/C, Macau",
       "desc": "",
-      "hours": "中午 11:30 至 3:00 晚上6:00至10:00",
+      "hours": "週一至週日 11:30–15:00、18:00–21:30",
       "phone": "固定電話:28382366",
       "website": "http://www.acvmacau.org/admin/Frontend/Detail?id=872520606967402496",
       "tags": [
@@ -678,7 +678,8 @@
       "lat": 22.20177851479233,
       "lng": 113.54408965137131,
       "coordinateSource": "",
-      "img": "assets/catalog-bb31af75-fa6c-52fb-8245-edb06e0efaff.webp"
+      "img": "assets/place-xiangji.jpg\nassets/place-xiangji-2.jpg",
+      "hours_en": "Mon–Sun 11:30–15:00, 18:00–21:30"
     },
     {
       "id": "catalog-54",
@@ -718,7 +719,7 @@
       "lat": 22.199760014543912,
       "lng": 113.54723999999999,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-rise-1.jpg\nassets/place-rise-2.jpg"
     },
     {
       "id": "catalog-57",
@@ -763,33 +764,37 @@
     {
       "id": "catalog-62",
       "row": 62,
-      "name": "O.N.E（本地純素皮具品牌）",
-      "en": "",
+      "name": "集點.PickUp Point",
+      "en": "PickUp Point — We Recycle Fashion",
       "cat": "買",
       "area": "澳門半島",
-      "address": "澳門聖祿杞街27號文昌大廈地下A座",
-      "desc": "ONE是一個設計師品牌，專注於生產純素皮革包和配飾，致力於打造對動物和地球友好的時尚產品。我們選用優質、耐用的純素皮革，並在可能的情況下，使用回收材料製作產品。",
-      "hours": "星期一至日 中午1:00 至 晚上9:00",
-      "phone": "+853 6268 6277",
-      "website": "https://one-concepts.com/zh",
+      "address": "澳門瘋堂中斜巷11號喜利大廈地下L1座",
+      "desc": "集點.PickUp Point 是由在奢侈品零售業有豐富經驗的兩位店主共同創立的二手工作室。這裡匯聚了各種時裝設計師和一線品牌回收的成衣、鞋子、包包和配飾，所有商品均經過嚴格鑑定及妥善的清潔處理，客戶可以混搭服裝造型、拍照或錄影等，還能買走心儀的二手時尚單品。工作室積極參與慈善及公益，會將部分收益捐贈給有需要的機構，並且注重環保，推崇時尚與生態環境和諧共存，提供可持續時尚的建議，以及衣櫥清理和回收服務等。",
+      "hours": "",
+      "phone": "+853 6689 8242",
+      "website": "https://www.instagram.com/pickuppointmo1.0/",
       "tags": [
+        "重用",
         "減廢"
       ],
-      "lat": 22.196695,
-      "lng": 113.544324,
+      "lat": 22.196578,
+      "lng": 113.544444,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-pickup-point.jpg",
+      "address_en": "Calçada Central de São Lázaro 11, Edf. Hei Lei, R/C L1, Macau",
+      "desc_en": "PickUp Point is a pre-loved fashion studio co-founded by two owners with extensive experience in luxury retail. It curates authenticated and professionally cleaned designer and luxury ready-to-wear, shoes, bags, and accessories, where visitors can style outfits, take photos or videos, and shop circular fashion pieces. Committed to philanthropy and sustainability, the studio donates part of its proceeds to charities and offers sustainable styling advice as well as wardrobe decluttering and recycling services.",
+      "hours_en": ""
     },
     {
       "id": "catalog-63",
       "row": 63,
-      "name": "五月沐苔天然生活用品 (The Moss Natural L",
-      "en": "",
+      "name": "五月沐苔 The Moss Natural Life",
+      "en": "The Moss Natural Life",
       "cat": "買",
       "area": "澳門半島",
       "address": "肥利喇亞美打大馬路（荷蘭園大馬路）60-60A號永明大廈BR/C",
       "desc": "澳門本土天然生活用品品牌，採用純天然植物萃取材料及可降解包裝，推出自備容器到店“裸買”洗潔精、天然洗衣粉、消毒及家居清潔用品的環保模式；同時自研手工皁、驅蚊膏、香薰蠟燭，定期開辦手作工作坊，並代售環保食物袋及環保月事用品",
-      "hours": "週二至週日 12:00–21:00（週一休息）；時代工廈點：週一至週六 10:30–17:30",
+      "hours": "週一至週六 12:00–21:00（週日休息）",
       "phone": "+853 6240 8882",
       "website": "https://www.facebook.com/TheMoss.co",
       "tags": [
@@ -798,7 +803,8 @@
       "lat": 22.19721,
       "lng": 113.54592,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-moss-1.jpg\nassets/place-moss-2.jpg\nassets/place-moss-3.jpg\nassets/place-moss-4.jpg",
+      "hours_en": "Mon–Sat 12:00–21:00 (Closed on Sundays)"
     },
     {
       "id": "catalog-64",
@@ -817,26 +823,6 @@
       ],
       "lat": 22.191948,
       "lng": 113.535887,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-65",
-      "row": 65,
-      "name": "StuffBOX 自然友善店 (Natural Friendly Store)",
-      "en": "Natural Friendly Store",
-      "cat": "買",
-      "area": "澳門半島",
-      "address": "羅沙達街30號A地下（國父紀念館後面街）",
-      "desc": "澳門首個以走塑爲主題的平台及商店。提供洗頭水、沐浴露、洗潔精、海洋友善防曬乳、無患子及茶籽粉裸買（請自備容器）；銷售洗髮餅、伸縮杯、食物袋，並提供全澳首創環保餐具租借服務",
-      "hours": "週一、三至五 11:30–19:30；週六、日 13:00–18:00（週二休息）",
-      "phone": "+853 6560 2296",
-      "website": "https://www.facebook.com/SBmacau",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.200038,
-      "lng": 113.548668,
       "coordinateSource": "",
       "img": ""
     },
@@ -2287,7 +2273,7 @@
       "lat": 22.201854,
       "lng": 113.551821,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-lowcarbon-1.jpg\nassets/place-lowcarbon-2.jpg"
     },
     {
       "id": "catalog-169",
@@ -2648,6 +2634,114 @@
       "status": "published",
       "created_at": "2026-12-16T03:23:00.000Z",
       "updated_at": "2026-12-16T03:23:00.000Z"
+    },
+    {
+      "id": "place-furugiya-hiyori",
+      "name": "古着屋",
+      "en": "Furugiya Hiyori — Used & Vintage",
+      "cat": "買",
+      "area": "澳門半島",
+      "address": "澳門水坑尾巷16號A",
+      "address_en": "Travessa dos Santos 16-A, Macau",
+      "lat": 22.195484,
+      "lng": 113.54434,
+      "tags": [
+        "重用",
+        "減廢"
+      ],
+      "desc": "藏身於水坑尾巷的日系古著選物小店（古着屋 日和），精選二手服飾與復古單品，推動衣物循環再穿。",
+      "desc_en": "A cosy used & vintage clothing shop tucked inside Travessa dos Santos, curating pre-loved garments for circular fashion.",
+      "story": "",
+      "story_en": "",
+      "hours": "14:30 - 20:00",
+      "hours_en": "14:30 - 20:00",
+      "phone": "",
+      "website": "https://www.instagram.com/furugiya_hiyori/",
+      "img": "assets/place-furugiya-hiyori.jpg",
+      "status": "published",
+      "created_at": "2026-12-17T01:51:00.000Z",
+      "updated_at": "2026-12-17T01:51:00.000Z"
+    },
+    {
+      "id": "place-vintage-around",
+      "name": "阿灣古著 Vintage Around",
+      "en": "Vintage Around",
+      "cat": "買",
+      "area": "澳門半島",
+      "address": "澳門荷蘭園大馬路44B (塔石廣場行車隧道向盧九方向第二個燈位，童畫王國旁)",
+      "address_en": "Avenida do Conselheiro Ferreira de Almeida 44B, Macau",
+      "lat": 22.199099,
+      "lng": 113.547589,
+      "tags": [
+        "重用",
+        "減廢"
+      ],
+      "desc": "位於荷蘭園大馬路的本地古著選物店，精選多款復古外套、襯衫與二手服飾，推動惜物重穿的循環時尚。",
+      "desc_en": "Local vintage clothing store on Avenida do Conselheiro Ferreira de Almeida offering curated pre-loved jackets, shirts and retro apparel.",
+      "story": "",
+      "story_en": "",
+      "hours": "",
+      "hours_en": "",
+      "phone": "",
+      "website": "https://www.facebook.com/vintagearoundmo",
+      "img": "assets/place-vintage-around.jpg",
+      "status": "published",
+      "created_at": "2026-12-17T04:13:00.000Z",
+      "updated_at": "2026-12-17T04:13:00.000Z"
+    },
+    {
+      "id": "place-mamaday",
+      "name": "MAMADAY",
+      "en": "MAMADAY — Vintage Used Select",
+      "cat": "買",
+      "area": "澳門半島",
+      "address": "澳門荷蘭園大馬路30-A",
+      "address_en": "Avenida do Conselheiro Ferreira de Almeida 30-A, Macau",
+      "lat": 22.19706,
+      "lng": 113.54605,
+      "tags": [
+        "重用",
+        "減廢"
+      ],
+      "desc": "位於荷蘭園大馬路的古著與二手選物店（Vintage Used Select），精選復古服飾及特色二手單品。",
+      "desc_en": "Vintage and pre-loved select store on Avenida do Conselheiro Ferreira de Almeida curating unique second-hand garments.",
+      "story": "",
+      "story_en": "",
+      "hours": "週一至週日 12:00 - 20:00",
+      "hours_en": "Mon–Sun 12:00 - 20:00",
+      "phone": "",
+      "website": "",
+      "img": "assets/place-mamaday.jpg",
+      "status": "published",
+      "created_at": "2026-12-17T04:15:00.000Z",
+      "updated_at": "2026-12-17T04:15:00.000Z"
+    },
+    {
+      "id": "place-qili",
+      "name": "綺麗洋服制服",
+      "en": "Qi Li Tailors & Uniforms",
+      "cat": "修",
+      "area": "澳門半島",
+      "address": "澳門美的路主教街11號永麗大廈地下C",
+      "address_en": "Rua do Bispo Medeiros 11-C, Edf. Weng Lai, R/C, Macau",
+      "lat": 22.199542,
+      "lng": 113.547213,
+      "tags": [
+        "重用",
+        "社區"
+      ],
+      "desc": "提供度身訂造西裝、禮服、西褲、制服與專業改衫修補服務。聯絡電郵：qilimaster@yahoo.com.hk",
+      "desc_en": "Tailoring and garment alteration shop offering bespoke suits, uniforms and clothing repairs. Email: qilimaster@yahoo.com.hk",
+      "story": "",
+      "story_en": "",
+      "hours": "11:00 - 19:00",
+      "hours_en": "11:00 AM - 7:00 PM",
+      "phone": "+853 6629 8841",
+      "website": "https://i.yp.mo/qilitailorsuniform/",
+      "img": "assets/place-qili-1.jpg\nassets/place-qili-2.jpg",
+      "status": "published",
+      "created_at": "2026-12-17T04:29:00.000Z",
+      "updated_at": "2026-12-17T04:29:00.000Z"
     }
   ],
   "routes": [],
