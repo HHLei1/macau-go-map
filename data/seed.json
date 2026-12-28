@@ -98,7 +98,7 @@
       "lat": 22.203045984681623,
       "lng": 113.54003218434869,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-dlight.jpg"
     },
     {
       "id": "catalog-10",
@@ -198,7 +198,7 @@
       "lat": 22.20901673669965,
       "lng": 113.5364375023483,
       "coordinateSource": "",
-      "img": "assets/catalog-2936b0bf-5e77-5e7a-b801-ddcf9555ccbe.webp"
+      "img": "assets/place-tiangengge-qingzhou.jpg"
     },
     {
       "id": "catalog-15",
@@ -498,7 +498,7 @@
       "lat": 22.210686305650665,
       "lng": 113.54517191398817,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-so-kitchen.jpg"
     },
     {
       "id": "catalog-44",
@@ -538,7 +538,7 @@
       "lat": 22.20706629229489,
       "lng": 113.54346552183375,
       "coordinateSource": "",
-      "img": "assets/catalog-ae33d969-f161-5bc7-a35b-299f15004722.webp"
+      "img": "assets/place-shanyuan-1.jpg\nassets/place-shanyuan-2.jpg"
     },
     {
       "id": "catalog-46",
@@ -618,7 +618,7 @@
       "lat": 22.2061519780653,
       "lng": 113.54294191059759,
       "coordinateSource": "",
-      "img": "assets/catalog-c418d6fc-9aad-5be8-97d3-14ab83e0fe6e.webp"
+      "img": "assets/place-sjoey-1.jpg\nassets/place-sjoey-2.jpg"
     },
     {
       "id": "catalog-51",
@@ -810,46 +810,6 @@
       "img": ""
     },
     {
-      "id": "catalog-66",
-      "row": 66,
-      "name": "森島選物 (Banbu Concept Store)",
-      "en": "Banbu Concept Store",
-      "cat": "買",
-      "area": "澳門半島",
-      "address": "得勝花園店：士多鳥拜斯大馬路9A-9B號豐裕大廈地下B",
-      "desc": "成立於2018年的澳門在地生活選品概念店，引進臺灣“好日子 agooday”環保減塑用品、本地天然精油香氛及永續設計選物",
-      "hours": "得勝花園店：11:00–20:30",
-      "phone": "+853 6623 6189 / 6281 8321",
-      "website": "https://www.facebook.com/profile.php?id=100063733133554#",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.199193,
-      "lng": 113.54831,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
-      "id": "catalog-70",
-      "row": 70,
-      "name": "澳門明愛“福悠坊” (Caritas Macau Fook Yau Fong)",
-      "en": "Caritas Macau Fook Yau Fong",
-      "cat": "買",
-      "area": "澳門半島",
-      "address": "俾利喇街137號至145號寶豐工業大廈4樓A座",
-      "desc": "一方面是要達致資源享用有道的環保目的，另一方面讓有需要人士可以廉價選購合用及心儀的物品，同時協助弱勢社群重投就業市場。",
-      "hours": "星期一至星期日：上午10:00-下午07:00\n\n公眾假期休息",
-      "phone": "+853 6288 5793",
-      "website": "https://caritas.org.mo/social_innovation/218",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.20471,
-      "lng": 113.548233,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
       "id": "catalog-71",
       "row": 71,
       "name": "救世軍家品店（高士德店）",
@@ -948,26 +908,6 @@
       "lng": 113.546683,
       "coordinateSource": "",
       "img": "assets/place-taiyang-clean.jpg"
-    },
-    {
-      "id": "catalog-81",
-      "row": 81,
-      "name": "澳門快菲爾 Fifie （專業改衣服務）",
-      "en": "",
-      "cat": "修",
-      "area": "澳門半島",
-      "address": "荷蘭園門市：荷蘭園大馬路61號悅雅軒地下",
-      "desc": "消委會“誠信店”認證的西裝定製及專業改衣中心，提供舊衣尺寸修改、修補與版型調整服務，減少因不合身或局部破損造成的衣物浪費",
-      "hours": "週一、三至週日 12:00–20:00（逢週二及特定假期休息）",
-      "phone": "+853 6811 1039",
-      "website": "https://fifie.com.mo/category/19712",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.197292,
-      "lng": 113.545773,
-      "coordinateSource": "",
-      "img": ""
     },
     {
       "id": "catalog-92",
@@ -2103,24 +2043,6 @@
       "coordinateSource": "",
       "img": "assets/place-oxfam-1.jpg\nassets/place-oxfam-2.jpg",
       "hours_en": "Mon–Fri 09:00 - 13:00, 14:00 - 18:00 (Closed on weekends & public holidays)"
-    },
-    {
-      "id": "catalog-155",
-      "row": 155,
-      "name": "市政署園林綠化廳——自然護理處",
-      "en": "",
-      "cat": "學",
-      "area": "澳門半島",
-      "address": "何賢紳士大馬路政府（青茂）辦公大樓11樓（亦可於中華廣場、北區及中區市民服務中心辦理）",
-      "desc": "爲學校、機構及團體（15至50人，須提前15個工作天申請；每人5澳門元，65歲以上長者及12歲以下小童免費，20人以上團體豁免收費）提供市政署導賞員帶隊服務，實地講解步行徑、濕地及香徑藥谷的生態科普知識",
-      "hours": "週一至週四 09:00–13:00、14:30–17:45；週五 09:00–13:00、14:30–17:30（週末及公眾假期休息）",
-      "phone": "+853 2888 0087",
-      "website": "https://www.iam.gov.mo/nature",
-      "tags": [],
-      "lat": 22.212754,
-      "lng": 113.542008,
-      "coordinateSource": "",
-      "img": ""
     },
     {
       "id": "catalog-157",
