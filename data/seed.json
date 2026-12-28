@@ -18,7 +18,7 @@
       "lat": 22.206858,
       "lng": 113.547919,
       "coordinateSource": "",
-      "img": "assets/catalog-f82c9f2b-fde8-5123-b092-4425d3b3fd16.webp"
+      "img": "assets/place-utm-restaurant-1.jpg\nassets/place-utm-restaurant-2.jpg"
     },
     {
       "id": "catalog-5",
@@ -58,7 +58,7 @@
       "lat": 22.21022251624624,
       "lng": 113.55820121425897,
       "coordinateSource": "",
-      "img": "assets/catalog-30665721-c830-50b7-a62d-398af1242fd5.webp"
+      "img": "assets/place-vega-vega.jpg"
     },
     {
       "id": "catalog-7",
@@ -101,26 +101,6 @@
       "img": ""
     },
     {
-      "id": "catalog-9",
-      "row": 9,
-      "name": "沙律掂 (Top Salad)",
-      "en": "Top Salad",
-      "cat": "食",
-      "area": "澳門半島",
-      "address": "澳門黑沙環湧海新街海濱花園9座B鋪",
-      "desc": "健康沙拉輕食外賣店，積極推行源頭減塑",
-      "hours": "週一至週六 10:30–20:00",
-      "phone": "+853 6881 3335",
-      "website": "https://www.facebook.com/topsaladmo/",
-      "tags": [
-        "食物"
-      ],
-      "lat": 22.207934,
-      "lng": 113.554871,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
       "id": "catalog-10",
       "row": 10,
       "name": "Veggie Macau素·茶舍",
@@ -138,7 +118,7 @@
       "lat": 22.20253227500159,
       "lng": 113.54239158157422,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-veggie-macau-1.jpg\nassets/place-veggie-macau-2.jpg"
     },
     {
       "id": "catalog-11",
@@ -258,7 +238,7 @@
       "lat": 22.204932,
       "lng": 113.546211,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-cheongsauchai-1.jpg\nassets/place-cheongsauchai-2.jpg"
     },
     {
       "id": "catalog-17",
@@ -278,7 +258,7 @@
       "lat": 22.210620223441804,
       "lng": 113.54926683068457,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-weishifang.jpg"
     },
     {
       "id": "catalog-18",
@@ -318,12 +298,12 @@
       "lat": 22.204841797719283,
       "lng": 113.54650236222061,
       "coordinateSource": "",
-      "img": "assets/catalog-31f28696-0c4d-58ef-86ab-75c30aa5fe2c.webp"
+      "img": "assets/place-jixiang-veggie.jpg"
     },
     {
       "id": "catalog-24",
       "row": 24,
-      "name": "仙台素料雜貨（義字街店）(素食材料店) (外賣店) Sin Toi",
+      "name": "仙台素料雜貨（義字街店）Sin Toi",
       "en": "",
       "cat": "食",
       "area": "澳門半島",
@@ -338,7 +318,7 @@
       "lat": 22.203810838887527,
       "lng": 113.54470777847932,
       "coordinateSource": "",
-      "img": "assets/catalog-81cced56-b9bd-53a8-93be-ba91331bd036.webp"
+      "img": "assets/place-sintoi-yizi.jpg"
     },
     {
       "id": "catalog-25",
@@ -378,7 +358,7 @@
       "lat": 22.210097,
       "lng": 113.552348,
       "coordinateSource": "",
-      "img": "assets/catalog-b52ffef0-fc2e-507b-8609-5d587357b0d9.webp"
+      "img": "assets/place-gongdemen-taishan.jpg"
     },
     {
       "id": "catalog-27",
@@ -438,7 +418,7 @@
       "lat": 22.201031072792617,
       "lng": 113.54296122675834,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-ruyizhai.jpg"
     },
     {
       "id": "catalog-31",
@@ -578,7 +558,7 @@
       "lat": 22.211024823099827,
       "lng": 113.55755206768052,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-more-more-veggie-1.jpg\nassets/place-more-more-veggie-2.jpg"
     },
     {
       "id": "catalog-47",
@@ -689,7 +669,7 @@
       "cat": "食",
       "area": "澳門半島",
       "address": "澳門鏡湖馬路139號新恒大廈地下A",
-      "desc": "🌱 愛地球｜不只是素食外賣，更是一種生活態度\n每份餐點，都爲地球減少負擔，也爲身體注入能量\n透過美味、便捷的素食選擇，輕鬆加入綠色飲食行列，一起守護環境與動物🐾\n🍳 人氣小食：鐵板豆腐、鐵板小土豆、手打檸檬茶\n🌿 多款優質菇菌、進口產品、冷凍素料，讓素食選擇更豐富、更安心\n🥗 我們的使命是讓喫素變得簡單有趣\n不用犧牲美味，也能愛地球！這裏總有一道料理，能驚豔你的味蕾✨",
+      "desc": "",
       "hours": "星期一09:30 - 19:30\n星期二至六10:00 - 20:00",
       "phone": "+853 6663 8499",
       "website": "https://www.facebook.com/p/%E6%84%9B%E5%9C%B0%E7%90%83%E7%B4%A0%E9%A3%9F-100069143713404/?locale=zh_CN",
@@ -699,7 +679,10 @@
       "lat": 22.203563832552067,
       "lng": 113.54260970000001,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-love-earth.jpg",
+      "desc_en": "",
+      "story": "",
+      "story_en": ""
     },
     {
       "id": "catalog-55",
@@ -847,26 +830,6 @@
       "img": ""
     },
     {
-      "id": "catalog-69",
-      "row": 69,
-      "name": "喜悅市場社會企業",
-      "en": "",
-      "cat": "買",
-      "area": "澳門半島",
-      "address": "澳門黑沙環巷8號發利工業大廈6AA座",
-      "desc": "喜悅市場內售賣全新及二手物品眾多，包括有衣物、手袋、棉被、雨傘、行李箱、玩具、毛公仔、食用及廚具器皿、小型電器用品、食品、傢俱擺設和紀念品等。喜悅市場致力推動環保公益，鼓勵社會大眾和企業源頭減廢及珍惜資源，同時向社會推動資源共享，減少不必要的購買，用行動來為環保出力。",
-      "hours": "週一至週日，上午10時至下午7時 (強制性假期休息)",
-      "phone": "2852 0322",
-      "website": "https://www.fuhong.org.mo/happy_market/index/about.html",
-      "tags": [
-        "減廢"
-      ],
-      "lat": 22.207964,
-      "lng": 113.549244,
-      "coordinateSource": "",
-      "img": ""
-    },
-    {
       "id": "catalog-70",
       "row": 70,
       "name": "澳門明愛“福悠坊” (Caritas Macau Fook Yau Fong)",
@@ -895,7 +858,7 @@
       "area": "澳門半島",
       "address": "高士德大馬路107號德寶安大廈地下AC座",
       "desc": "致力回收物資，一方面推廣循環再用的精神；另一方面轉贈予有需要人士，扶助弱勢。",
-      "hours": "週一至週六 10:00–19:00（或至20:30）；週日 13:30–20:001",
+      "hours": "週一至週六 10:00–19:00（或至20:30）；週日 13:30–20:00",
       "phone": "+853 6328 8841",
       "website": "https://www.facebook.com/recyclingprogrammemo/",
       "tags": [
@@ -904,7 +867,7 @@
       "lat": 22.204965,
       "lng": 113.544374,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-salvation-horta-1.jpg\nassets/place-salvation-horta-2.jpg\nassets/place-salvation-horta-3.jpg"
     },
     {
       "id": "catalog-75",
@@ -924,7 +887,7 @@
       "lat": 22.210349,
       "lng": 113.549677,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-sinmeng-1.jpg\nassets/place-sinmeng-2.jpg\nassets/place-sinmeng-3.jpg"
     },
     {
       "id": "catalog-76",
@@ -944,7 +907,7 @@
       "lat": 22.214219,
       "lng": 113.552978,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-fuhong-baoli.jpg"
     },
     {
       "id": "catalog-77",
@@ -984,7 +947,7 @@
       "lat": 22.202599,
       "lng": 113.546683,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-taiyang-clean.jpg"
     },
     {
       "id": "catalog-81",
@@ -2102,7 +2065,7 @@
       "lat": 22.207151,
       "lng": 113.548981,
       "coordinateSource": "https://www.openstreetmap.org/way/347579893",
-      "img": ""
+      "img": "assets/place-mongha-eco-1.jpg\nassets/place-mongha-eco-2.jpg\nassets/place-mongha-eco-3.jpg\nassets/place-mongha-eco-4.jpg\nassets/place-mongha-eco-5.jpg\nassets/place-mongha-eco-6.jpg"
     },
     {
       "id": "catalog-152",
@@ -2213,27 +2176,32 @@
       "lat": 22.204229,
       "lng": 113.553908,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-dspa-1.jpg\nassets/place-dspa-2.jpg"
     },
     {
       "id": "catalog-163",
       "row": 163,
-      "name": "澳門免廢生活協會 (Zero Waste Life Association Macau)",
-      "en": "Zero Waste Life Association Macau",
+      "name": "利安環保資源回收行",
+      "en": "Lee On Recycle Resources Company",
       "cat": "參與",
       "area": "澳門半島",
-      "address": "會址（澳門半島）：大纜巷40號B地下；常年淨灘點（路環）：路環竹灣及譚公廟一帶海岸",
-      "desc": "倡導“源頭減廢”與閒置資源配對的本地核心環保團體。常年每月組織市民前往路環竹灣及譚公廟淨灘併發布年度海岸清潔數據報告，同時舉辦飲品膠樽升級再造置物袋工作坊，呼籲“維修優先、減少包裝”。",
-      "hours": "【持續活躍 · 2025–2026年每月定期淨灘】\n\n每月定期組織公眾海岸清潔及社區讀書會/手作工作坊",
+      "address": "澳門大纜巷40號B地下",
+      "desc": "",
+      "hours": "",
       "phone": "",
-      "website": "https://www.facebook.com/MacauFreeCycle/",
+      "website": "",
       "tags": [
         "社區"
       ],
       "lat": 22.201669,
       "lng": 113.541543,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-lee-on-recycle.jpg",
+      "address_en": "",
+      "desc_en": "",
+      "story": "",
+      "story_en": "",
+      "hours_en": ""
     },
     {
       "id": "catalog-165",
@@ -2253,7 +2221,7 @@
       "lat": 22.205398,
       "lng": 113.553642,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-mepva.jpg"
     },
     {
       "id": "catalog-166",
@@ -2742,6 +2710,86 @@
       "status": "published",
       "created_at": "2026-12-17T04:29:00.000Z",
       "updated_at": "2026-12-17T04:29:00.000Z"
+    },
+    {
+      "id": "place-greenhouse-cafe",
+      "name": "Green house Cafe",
+      "en": "Greenhouse Café (青見咖啡)",
+      "cat": "食",
+      "area": "澳門半島",
+      "address": "澳門望廈炮台斜坡",
+      "address_en": "Rampa do Forte de Mong Há (Colina de Mong-Há), Macau",
+      "lat": 22.206723,
+      "lng": 113.548198,
+      "tags": [
+        "食物",
+        "減廢"
+      ],
+      "desc": "位於望廈炮台斜坡澳門旅遊大學（UTM）望廈校區內的「青見咖啡 Greenhouse Café」，提供咖啡、茶飲及輕食小點，響應校園綠色飲食與環保生活。",
+      "desc_en": "Greenhouse Café located inside the Macao University of Tourism (UTM) Mong-Há Campus on Colina de Mong-Há, serving coffee, tea, and light snacks.",
+      "story": "",
+      "story_en": "",
+      "hours": "",
+      "hours_en": "",
+      "phone": "",
+      "website": "",
+      "img": "assets/place-greenhouse-cafe-1.jpg\nassets/place-greenhouse-cafe-2.jpg",
+      "status": "published",
+      "created_at": "2026-12-28T01:13:00.000Z",
+      "updated_at": "2026-12-28T01:13:00.000Z"
+    },
+    {
+      "id": "place-deyuan-recycle",
+      "name": "德源回收貿易一人有限公司",
+      "en": "",
+      "cat": "買",
+      "area": "澳門半島",
+      "address": "澳門大興街47號地下",
+      "address_en": "Rua de João de Araújo 47, R/C, Macau",
+      "lat": 22.200831,
+      "lng": 113.541568,
+      "tags": [
+        "重用",
+        "減廢"
+      ],
+      "desc": "",
+      "desc_en": "",
+      "story": "",
+      "story_en": "",
+      "hours": "",
+      "hours_en": "",
+      "phone": "",
+      "website": "",
+      "img": "assets/place-deyuan-recycle.jpg",
+      "status": "published",
+      "created_at": "2026-12-28T01:32:00.000Z",
+      "updated_at": "2026-12-28T01:32:00.000Z"
+    },
+    {
+      "id": "place-zhenshanzhai",
+      "name": "眞善齋",
+      "en": "",
+      "cat": "食",
+      "area": "澳門半島",
+      "address": "澳門福安街73號地下",
+      "address_en": "",
+      "lat": 22.200528,
+      "lng": 113.54112,
+      "tags": [
+        "食物"
+      ],
+      "desc": "",
+      "desc_en": "",
+      "story": "",
+      "story_en": "",
+      "hours": "",
+      "hours_en": "",
+      "phone": "",
+      "website": "",
+      "img": "assets/place-zhenshanzhai.jpg",
+      "status": "published",
+      "created_at": "2026-12-28T01:33:00.000Z",
+      "updated_at": "2026-12-28T01:33:00.000Z"
     }
   ],
   "routes": [],
