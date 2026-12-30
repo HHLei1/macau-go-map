@@ -807,7 +807,7 @@
       "lat": 22.191948,
       "lng": 113.535887,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-mailon-1.jpg\nassets/place-mailon-2.jpg"
     },
     {
       "id": "catalog-71",
@@ -1028,26 +1028,6 @@
       "lng": 113.55935888106639,
       "coordinateSource": "https://www.openstreetmap.org/way/781561221",
       "img": "assets/catalog-5dd7f21e-8631-596d-b442-66610a2cdbcc.webp"
-    },
-    {
-      "id": "catalog-101",
-      "row": 101,
-      "name": "澳門國際環保合作發展論壇及展覽 (MIECF)",
-      "en": "MIECF",
-      "cat": "去",
-      "area": "氹仔",
-      "address": "路氹城大型會展中心（項目經理機構位於澳門半島羅理基博士大馬路223-225號南光大廈8樓D室）",
-      "desc": "自2008年起由澳門特區政府牽頭主辦的國際環保盛會。在“綠色公眾日”免費向市民展示最新環保科技、本澳環保基建模型及生態生活展板，並由澳門低碳發展協會等聯合頒發“環保展臺嘉許獎及綠色電費回贈",
-      "hours": "每年定期舉辦",
-      "phone": "+853 8798 9675",
-      "website": "https://www.macaomiecf.com",
-      "tags": [
-        "自然與生物多樣性"
-      ],
-      "lat": 22.144734,
-      "lng": 113.558939,
-      "coordinateSource": "",
-      "img": ""
     },
     {
       "id": "catalog-102",
@@ -2303,7 +2283,7 @@
       "lat": 22.212096,
       "lng": 113.548204,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-ecofun-barbosa.jpg"
     },
     {
       "id": "catalog-176",
@@ -2343,7 +2323,7 @@
       "lat": 22.203376,
       "lng": 113.537516,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-ecofun-lammautong-1.jpg\nassets/place-ecofun-lammautong-2.jpg"
     },
     {
       "id": "catalog-178",
