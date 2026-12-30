@@ -36,25 +36,25 @@ const I=(n,s=20)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="non
 
 const zh={nav:['首頁','地圖','主題路線','人物故事','投稿／評價','關於我們'],explore:'探索地圖',read:'閱讀故事',more:'查看全部故事',places:'個地點',all:'全部',search:'搜尋地點、活動、文章或關鍵字',filters:['生活入口','生態標籤','地區'],routesTitle:'主題路線',routesIntro:'從日常出發，跟著地方和人的故事慢慢走。每條路線都是一次重新認識澳門的機會。',storiesTitle:'人物／地方故事',storiesIntro:'看見人，才看見地方的力量。這些是在澳門街巷裡，默默讓城市變得更好的人。',aboutTitle:'關於綠門GO',aboutBody:'我們以澳門的地方、人物與行動為起點，透過地圖讓更多人看見日常生活中的改變力量。每一個小小的選擇，都能讓城市更綠色、更宜居。'};
 const en={nav:['Home','Map','Routes','Stories','Contribute / Review','About'],explore:'Explore the map',read:'Read the story',more:'All stories',places:'places',all:'All',search:'Search places, activities, stories or keywords',filters:['Everyday entry','Ecology tags','Area'],routesTitle:'Routes',routesIntro:'Follow local places and people at a slower pace. Every route is a chance to meet Macau again.',storiesTitle:'People & place stories',storiesIntro:'See the people and you begin to see the power of place — the neighbours quietly making Macau better.',aboutTitle:'About Green GO',aboutBody:'We begin with Macau’s places, people and local action. This map helps more people notice the quiet changes already happening in everyday life. Every thoughtful choice can make the city greener and more liveable.'};
-const fallbackSite={heroTitleZh:'從一個地方，\n遇見更好的日常。',heroTitleEn:'Begin with a place.\nMeet a better everyday life.',heroBodyZh:'帶入永續旅遊、融入生活、在地探索，走進更綠色、更關懷與更有韌性的日常。',heroBodyEn:'Travel slowly, live locally and discover a greener, kinder and more resilient Macau.',heroImage:'assets/flat-waterfront.webp',heroArticleId:'story-garden',searchPlaceholderZh:'搜尋地點、活動、文章或關鍵字',searchPlaceholderEn:'Search places, activities, stories or keywords',hotSearchesZh:['修補日常','澳門滋味','親近自然'],hotSearchesEn:['Repair culture','Local flavours','Urban nature'],catsTitleZh:'六種方式，走進綠色澳門',catsTitleEn:'Six ways into a greener Macau',catsBodyZh:'從吃一頓飯、修一雙鞋開始。選一個入口，地圖會帶你找到附近的好地方。',catsBodyEn:'Start with a meal or a mended shoe. Pick an entry point and the map will lead you to good places nearby.',categories:[],routesTitleZh:'跟著路線，慢慢走',routesTitleEn:'Slow routes through the city',routesBodyZh:'從日常出發，跟著地方和人的故事慢慢走。每條路線都是一次重新認識澳門的機會。',routesBodyEn:'Follow local places and people at a slower pace. Every route is a chance to meet Macau again.',expTitleZh:'用戶體驗',expTitleEn:'Community Voices',expBodyZh:'聽聽在澳門生活與散步的人，怎麼用這張地圖遇見日常裡的綠意。',expBodyEn:'How neighbours and explorers use the map to find greener everyday moments in Macau.',experiences:[
- {id:'exp-1',author:'@momo_macau',textZh:'週末跟著綠門GO地圖去望廈吃蔬食，本來只是想隨便找間安靜的小店吃頓午飯，沒想到老闆娘親自介紹每一道菜用的本地農場時蔬，還分享了他們減少廚餘和不使用即棄餐盒的做法。坐在窗邊看著老區街景，突然覺得澳門的慢生活其實一直都在，只是以前走得太快沒發現。',textEn:'Followed Green GO to Mong Ha for a plant-based lunch. The owner walked us through the local farm produce and their zero-waste kitchen habits—such a warm, unhurried afternoon.',image:'assets/flat-cafe.webp'},
+const fallbackSite={heroTitleZh:'從一個地方，\n遇見更好的日常。',heroTitleEn:'Begin with a place.\nMeet a better everyday life.',heroBodyZh:'帶入永續旅遊、融入生活、在地探索，走進更綠色、更關懷與更有韌性的日常。',heroBodyEn:'Travel slowly, live locally and discover a greener, kinder and more resilient Macau.',heroImage:'assets/place-cotai-eco-3.jpg',heroArticleId:'story-garden',searchPlaceholderZh:'搜尋地點、活動、文章或關鍵字',searchPlaceholderEn:'Search places, activities, stories or keywords',hotSearchesZh:['修補日常','澳門滋味','親近自然'],hotSearchesEn:['Repair culture','Local flavours','Urban nature'],catsTitleZh:'六種方式，走進綠色澳門',catsTitleEn:'Six ways into a greener Macau',catsBodyZh:'從吃一頓飯、修一雙鞋開始。選一個入口，地圖會帶你找到附近的好地方。',catsBodyEn:'Start with a meal or a mended shoe. Pick an entry point and the map will lead you to good places nearby.',categories:[],routesTitleZh:'跟著路線，慢慢走',routesTitleEn:'Slow routes through the city',routesBodyZh:'從日常出發，跟著地方和人的故事慢慢走。每條路線都是一次重新認識澳門的機會。',routesBodyEn:'Follow local places and people at a slower pace. Every route is a chance to meet Macau again.',expTitleZh:'用戶體驗',expTitleEn:'Community Voices',expBodyZh:'聽聽在澳門生活與散步的人，怎麼用這張地圖遇見日常裡的綠意。',expBodyEn:'How neighbours and explorers use the map to find greener everyday moments in Macau.',experiences:[
+ {id:'exp-1',author:'@momo_macau',textZh:'週末跟著綠門GO地圖去望廈吃蔬食，本來只是想隨便找間安靜的小店吃頓午飯，沒想到老闆娘親自介紹每一道菜用的本地農場時蔬，還分享了他們減少廚餘和不使用即棄餐盒的做法。坐在窗邊看著老區街景，突然覺得澳門的慢生活其實一直都在，只是以前走得太快沒發現。',textEn:'Followed Green GO to Mong Ha for a plant-based lunch. The owner walked us through the local farm produce and their zero-waste kitchen habits—such a warm, unhurried afternoon.',image:'assets/place-utm-restaurant-1.jpg'},
  {id:'exp-2',author:'@jenny_c',textZh:'介面很乾淨，在手機上找氹仔的零包裝雜貨店超方便，點一下就能直接導航過去！',textEn:'Clean interface—found a zero-waste shop in Taipa and navigated straight there.',image:''},
- {id:'exp-3',author:'@coloane_breeze',textZh:'照著「城市裡還有自然嗎？」走了一趟龍環葡韻濕地，第一次在市區旁靜靜看到這麼多白鷺在紅樹林間覓食。',textEn:'Walked the Taipa wetland route and watched egrets right beside the city.',image:'assets/flat-coast.webp'},
+ {id:'exp-3',author:'@coloane_breeze',textZh:'照著「城市裡還有自然嗎？」走了一趟龍環葡韻濕地，第一次在市區旁靜靜看到這麼多白鷺在紅樹林間覓食。',textEn:'Walked the Taipa wetland route and watched egrets right beside the city.',image:'assets/catalog-bf4ecc0a-d311-5165-8b8e-03edf53025b4.webp'},
  {id:'exp-4',author:'@ah_fai_walk',textZh:'以前總覺得皮鞋穿舊或鞋底開膠就該丟掉再買一雙，後來在地圖上看到亞婆井附近還有一位老師傅堅持手工補鞋。那天把穿了五年的牛津鞋拿過去，師傅仔細檢查縫線後花了半小時細心修補，還教我平常怎麼上油保養。拿回修好的鞋那一刻真的很有溫度，修補的不只是物件，也是這座城市惜物的人情味。',textEn:'Used to toss worn-out shoes until I found an old cobbler near Lilau Square on the map. He repaired my five-year-old pair in half an hour and taught me how to care for the leather.',image:''},
- {id:'exp-5',author:'@kit_cycling',textZh:'上週騎單車經過筷子基時後輪突然漏氣，急忙打開地圖搜尋「修」，果然找到轉角處的單車維修點。師傅十幾分鐘就幫我補好內胎，還順手調校了煞車鬆緊，收費公道又不用換掉整條輪胎，環保又省錢。',textEn:'Got a flat tyre near Fai Chi Kei and found a neighbourhood bike repair spot within minutes—patched and tuned in fifteen minutes without wasting a new tube.',image:'assets/flat-repairbike.webp'},
+ {id:'exp-5',author:'@kit_cycling',textZh:'上週騎單車經過筷子基時後輪突然漏氣，急忙打開地圖搜尋「修」，果然找到轉角處的單車維修點。師傅十幾分鐘就幫我補好內胎，還順手調校了煞車鬆緊，收費公道又不用換掉整條輪胎，環保又省錢。',textEn:'Got a flat tyre near Fai Chi Kei and found a neighbourhood bike repair spot within minutes—patched and tuned in fifteen minutes without wasting a new tube.',image:'assets/place-sp-tailor-hut.jpg'},
  {id:'exp-6',author:'@sara_reads',textZh:'很喜歡網站裡的人物故事專訪，本來只是想查幾個環保店舖的地址，結果一口氣把修補師傅、社區農圃和青年行動的文章全讀完了。原來澳門的街巷裡藏著這麼多默默堅持永續生活的小人物，他們不喊口號，只是日復一日把一件小事做好。每次心情浮躁的時候讀一讀，都會覺得這座城市還有很多值得探索和守護的角落。',textEn:'Came for store addresses and ended up reading every single story. Behind Macau’s busy streets are quiet makers and neighbours keeping sustainability alive every day without fanfare.',image:''},
- {id:'exp-7',author:'@lucas_mo',textZh:'帶外地朋友用綠門GO逛下環街市和舊城區，比一般旅遊書更有生活感，朋友超喜歡。',textEn:'Showed visiting friends around Barra Market using Green GO—felt like the real Macau.',image:'assets/flat-market.webp'},
+ {id:'exp-7',author:'@lucas_mo',textZh:'帶外地朋友用綠門GO逛下環街市和舊城區，比一般旅遊書更有生活感，朋友超喜歡。',textEn:'Showed visiting friends around Barra Market using Green GO—felt like the real Macau.',image:'assets/place-mailon-1.jpg'},
  {id:'exp-8',author:'@eco_student',textZh:'學校環保社團的週末考察路線就是參考這裡設計的！',textEn:'Our school eco-club designed our weekend walk straight from these curated routes!',image:''},
  {id:'exp-9',author:'@patane_oldstreet',textZh:'最近每天下班都會順路打開地圖看看附近有沒有沒去過的綠色小店，已經在「投稿／評價」推薦了一家沙梨頭的舊物選品店，希望之後能看到更多路環和離島的地點加入！',textEn:'I check the map after work for new neighbourhood spots and just submitted a vintage shop in Patane via Contribute / Review. Hoping to see more Coloane places soon!',image:''},
- {id:'exp-10',author:'@yoyo_taipa',textZh:'自備玻璃罐去買散裝乾貨和茶葉真的很有儀式感，老闆還會多送一小匙試飲的花茶。算下來一個月少用了幾十個塑膠袋，家裡的儲物櫃也變得整齊又治癒，會一直支持下去。',textEn:'Bringing my own jars for dry goods and loose-leaf tea feels great—cut dozens of plastic bags a month and my pantry has never looked tidier.',image:'assets/flat-shop.webp'}
-],featureTitleZh:'路環金像農場',featureTitleEn:'Kam Seong Farm',featureImage:'assets/flat-garden.webp',featureArticleId:'story-garden',aboutTitleZh:'關於綠門GO',aboutTitleEn:'About Green GO',aboutBodyZh:'我們以澳門的地方、人物與行動為起點，透過地圖讓更多人看見日常生活中的改變力量。每一個小小的選擇，都能讓城市更綠色、更宜居。',aboutBodyEn:'We begin with Macau’s places, people and local action. This map helps more people notice the quiet changes already happening in everyday life. Every thoughtful choice can make the city greener and more liveable.',aboutImage:'assets/flat-waterfront.webp',contactEmail:'G-GW@GREEN-GATEWAY.ORG',contactWebsite:'https://green-gateway.org',contactPhone:'+853 2859 1162',contactFax:'+853 2893 1085',contactAddressZh:'澳門崗頂前地4號',contactAddressEn:'Largo de Santo Agostinho 4 — Macau S.A.R',footerTaglineZh:'從澳門的地方與人物出發，探索更綠色的日常。',footerTaglineEn:'Start from Macau’s places and people, and discover a greener everyday life.',footerNoteZh:'一座城，很多種綠色生活。',footerNoteEn:'One city, many ways to live green.'};
+ {id:'exp-10',author:'@yoyo_taipa',textZh:'自備玻璃罐去買散裝乾貨和茶葉真的很有儀式感，老闆還會多送一小匙試飲的花茶。算下來一個月少用了幾十個塑膠袋，家裡的儲物櫃也變得整齊又治癒，會一直支持下去。',textEn:'Bringing my own jars for dry goods and loose-leaf tea feels great—cut dozens of plastic bags a month and my pantry has never looked tidier.',image:'assets/place-moss-2.jpg'}
+],featureTitleZh:'路環金像農場',featureTitleEn:'Kam Seong Farm',featureImage:'assets/catalog-ec83f7d5-81de-56a5-a0d6-b2673c058e48.webp',featureArticleId:'story-garden',aboutTitleZh:'關於綠門GO',aboutTitleEn:'About Green GO',aboutBodyZh:'我們以澳門的地方、人物與行動為起點，透過地圖讓更多人看見日常生活中的改變力量。每一個小小的選擇，都能讓城市更綠色、更宜居。',aboutBodyEn:'We begin with Macau’s places, people and local action. This map helps more people notice the quiet changes already happening in everyday life. Every thoughtful choice can make the city greener and more liveable.',aboutImage:'assets/place-cotai-eco-3.jpg',contactEmail:'G-GW@GREEN-GATEWAY.ORG',contactWebsite:'https://green-gateway.org',contactPhone:'+853 2859 1162',contactFax:'+853 2893 1085',contactAddressZh:'澳門崗頂前地4號',contactAddressEn:'Largo de Santo Agostinho 4 — Macau S.A.R',footerTaglineZh:'從澳門的地方與人物出發，探索更綠色的日常。',footerTaglineEn:'Start from Macau’s places and people, and discover a greener everyday life.',footerNoteZh:'一座城，很多種綠色生活。',footerNoteEn:'One city, many ways to live green.'};
 const state={page:'home',id:'',lang:localStorage.getItem('gg-lang')==='en'?'en':'zh',places:[],articles:[],routes:[],site:fallbackSite,config:{},cat:'全部',area:'全部',query:'',view:'map',menu:false,mapFiltersOpen:false,step:1,booted:false,contribution:{type:'',name:'',area:'',address:'',tags:[],description:'',contact:'',image:'',uploadGrant:''}};
 const app=$('#app');let map,markerLayer;const placeMarkers=new Map();let selectedPlaceId='';
 const T=()=>state.lang==='en'?en:zh;
 const tx=(zhText,enText)=>state.lang==='en'?enText:zhText;
 const loc=(item,key,englishKey=`${key}_en`)=>state.lang==='en'?(item?.[englishKey]||item?.[key]||''):(item?.[key]||'');
 const S=key=>state.site[`${key}${state.lang==='en'?'En':'Zh'}`]||state.site[`${key}Zh`]||'';
-const imagePath=v=>String(v||'').split(/\r?\n/).map(s=>s.trim()).find(Boolean)||'assets/flat-waterfront.webp';
+const imagePath=v=>String(v||'').split(/\r?\n/).map(s=>s.trim()).find(Boolean)||'assets/place-cotai-eco-3.jpg';
 const placeImages=p=>String(p?.img||'').split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
 const navKeys=['home','map','routes','stories','contribute','about'];
 const reducedMotion=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -70,7 +70,7 @@ const mapCategories={
  '參與':{en:'Join / Recycle',color:'#FF2D55',icon:'people'}
 };
 const mapLabel=value=>state.lang==='en'?(mapCategories[value]?.en||{'食物':'Food','減廢':'Waste reduction','水':'Water','自然與生物多樣性':'Biodiversity','社區':'Community','文化':'Culture','青年':'Youth','澳門半島':'Macau Peninsula','氹仔':'Taipa','路環':'Coloane'}[value]||value):({'參與':'參與/回收'}[value]||value);
-const defaultCategories=[{key:'食',titleZh:'食',titleEn:'Eat',subtitleZh:'品味在地風味',subtitleEn:'Taste local flavours',image:'assets/flat-cafe.webp'},{key:'買',titleZh:'買',titleEn:'Shop',subtitleZh:'發掘特色好物',subtitleEn:'Choose thoughtful goods',image:'assets/flat-shop.webp'},{key:'修',titleZh:'修',titleEn:'Repair',subtitleZh:'延續物件的生命',subtitleEn:'Give objects another life',image:'assets/flat-afa.webp'},{key:'去',titleZh:'去',titleEn:'Explore',subtitleZh:'探索澳門之美',subtitleEn:'Discover another Macau',image:'assets/flat-waterfront.webp'},{key:'學',titleZh:'學',titleEn:'Learn',subtitleZh:'從自然與社區學習',subtitleEn:'Learn from place and nature',image:'assets/flat-learn.webp'},{key:'參與',titleZh:'參與/回收',titleEn:'Join / Recycle',subtitleZh:'一起創造改變',subtitleEn:'Take part in local change',image:'assets/flat-youth.webp'}];
+const defaultCategories=[{key:'食',titleZh:'食',titleEn:'Eat',subtitleZh:'品味在地風味',subtitleEn:'Taste local flavours',image:'assets/place-vega-vega.jpg'},{key:'買',titleZh:'買',titleEn:'Shop',subtitleZh:'發掘特色好物',subtitleEn:'Choose thoughtful goods',image:'assets/place-moss-1.jpg'},{key:'修',titleZh:'修',titleEn:'Repair',subtitleZh:'延續物件的生命',subtitleEn:'Give objects another life',image:'assets/place-sp-tailor-hut.jpg'},{key:'去',titleZh:'去',titleEn:'Explore',subtitleZh:'探索澳門之美',subtitleEn:'Discover another Macau',image:'assets/place-cotai-eco-3.jpg'},{key:'學',titleZh:'學',titleEn:'Learn',subtitleZh:'從自然與社區學習',subtitleEn:'Learn from place and nature',image:'assets/place-mongha-eco-1.jpg'},{key:'參與',titleZh:'參與/回收',titleEn:'Join / Recycle',subtitleZh:'一起創造改變',subtitleEn:'Take part in local change',image:'assets/place-ecofun-barbosa.jpg'}];
 
 /* ───────────── Shell ───────────── */
 function logo(){return `<a class="brand" href="#home" aria-label="綠門GO"><img src="assets/grg-logo.png" alt=""><span><strong>綠門GO</strong></span></a>`}
@@ -142,6 +142,56 @@ function onScroll(){
 window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(()=>{onScroll();ticking=false})}},{passive:true});
 
 /* ───────────── Home ───────────── */
+let heroTimer=null,heroSlidesList=[],heroIndex=0,heroLayer=0;
+function disposeHeroCarousel(){if(heroTimer){clearInterval(heroTimer);heroTimer=null}}
+function buildHeroSlides(){
+ const byCat={};const order=['去','食','買','修','學','參與'];
+ const seen=new Set();
+ for(const p of state.places){
+  const imgs=placeImages(p);
+  if(!imgs.length)continue;
+  const k=order.includes(p.cat)?p.cat:'去';
+  (byCat[k]=byCat[k]||[]).push(...imgs.filter(u=>{if(seen.has(u))return false;seen.add(u);return true}).map(src=>({src,id:p.id,name:loc(p,'name','en')||p.name,cat:p.cat,color:mapCategories[p.cat]?.color||'#28CD41'})));
+ }
+ const out=[];let more=true;
+ while(more){
+  more=false;
+  for(const k of order){const list=byCat[k];if(list?.length){out.push(list.shift());more=true}}
+ }
+ const leadIdx=out.findIndex(s=>s.src==='assets/place-cotai-eco-3.jpg');
+ if(leadIdx>0){const [lead]=out.splice(leadIdx,1);out.unshift(lead)}
+ return out.length?out:[{src:imagePath(state.site.heroImage),id:'',name:tx('探索澳門','Explore Macau'),cat:'去',color:'#28CD41'}];
+}
+function showHeroSlide(nextIdx){
+ const wrap=$('#hero-carousel');if(!wrap||!heroSlidesList.length)return;
+ heroIndex=(nextIdx+heroSlidesList.length)%heroSlidesList.length;
+ const s=heroSlidesList[heroIndex];
+ const imgs=$$('.hero-slide',wrap);
+ if(imgs.length===2){
+  const nextLayer=1-heroLayer;
+  imgs[nextLayer].src=s.src;
+  imgs[nextLayer].alt=s.name;
+  imgs[nextLayer].classList.add('is-active');
+  imgs[heroLayer].classList.remove('is-active');
+  heroLayer=nextLayer;
+ }
+ wrap.href=s.id?`#place/${encodeURIComponent(s.id)}`:'#map';
+ const cap=$('.hero-caption',wrap);
+ if(cap){cap.style.setProperty('--c',s.color);const label=$('span:last-child',cap);if(label)label.textContent=s.name}
+ const cnt=$('.hero-counter',wrap);
+ if(cnt)cnt.textContent=`${pad2(heroIndex+1)} / ${heroSlidesList.length}`;
+ const preload=heroSlidesList[(heroIndex+1)%heroSlidesList.length];
+ if(preload){const im=new Image();im.src=preload.src}
+}
+function startHeroCarousel(){
+ disposeHeroCarousel();
+ const wrap=$('#hero-carousel');if(!wrap||heroSlidesList.length<=1)return;
+ const preload=heroSlidesList[1];if(preload){const im=new Image();im.src=preload.src}
+ const kick=()=>{disposeHeroCarousel();if(!reducedMotion())heroTimer=setInterval(()=>showHeroSlide(heroIndex+1),3800)};
+ wrap.addEventListener('pointerenter',disposeHeroCarousel);
+ wrap.addEventListener('pointerleave',kick);
+ kick();
+}
 function articleFor(id){return state.articles.find(a=>a.id===id)}
 function goArticle(id){return `#article/${encodeURIComponent(id||'')}`}
 function categoryCounts(){const c={};for(const p of state.places)c[p.cat]=(c[p.cat]||0)+1;return c}
@@ -152,7 +202,8 @@ function home(){
  const hot=state.site[state.lang==='en'?'hotSearchesEn':'hotSearchesZh']||[];
  const featured=articleFor(state.site.featureArticleId);
  const routes=[...state.routes].sort((a,b)=>(b.img?1:0)-(a.img?1:0)).slice(0,3);
- const heroHref=articleFor(state.site.heroArticleId)?goArticle(state.site.heroArticleId):'#map';
+ heroSlidesList=buildHeroSlides();heroIndex=0;heroLayer=0;
+ const firstSlide=heroSlidesList[0];
  const pinned=state.places.filter(hasCoordinates).length;
  const tickerWords=Object.keys(mapCategories).flatMap(k=>{const c=categories.find(x=>x.key===k);return [[k,c?(state.lang==='en'?c.subtitleEn:c.subtitleZh):'']]});
  layout(`<main class="home-page">
@@ -169,7 +220,12 @@ function home(){
     <div class="hot"><span>${tx('熱門搜尋','Popular')}</span>${hot.map(x=>`<button type="button" data-quick="${esc(x)}">${esc(x)}</button>`).join('')}</div>
    </div>
    <div class="hero-visual">
-    <a class="hero-frame" href="${heroHref}" aria-label="${tx('探索澳門','Explore Macau')}"><img data-parallax="-0.04" src="${esc(imagePath(state.site.heroImage))}" alt="" fetchpriority="high"><span class="hero-frame-label">${tx('探索澳門','Explore Macau')} ${I('arrowUpRight',15)}</span></a>
+    <a id="hero-carousel" class="hero-frame hero-carousel" href="${firstSlide.id?`#place/${encodeURIComponent(firstSlide.id)}`:'#map'}" aria-label="${tx('探索澳門','Explore Macau')}">
+     <img class="hero-slide is-active" src="${esc(firstSlide.src)}" alt="${esc(firstSlide.name)}" fetchpriority="high">
+     <img class="hero-slide" src="${esc(heroSlidesList[1]?.src||firstSlide.src)}" alt="" aria-hidden="true">
+     <span class="hero-caption" style="--c:${firstSlide.color}"><span class="dot"></span><span>${esc(firstSlide.name)}</span></span>
+     ${heroSlidesList.length>1?`<span class="hero-nav"><button type="button" class="hero-prev" data-action="hero-prev" aria-label="${tx('上一張','Previous photo')}">${I('arrow',15)}</button><span class="hero-counter">01 / ${heroSlidesList.length}</span><button type="button" class="hero-next" data-action="hero-next" aria-label="${tx('下一張','Next photo')}">${I('arrow',15)}</button></span>`:`<span class="hero-frame-label">${tx('探索澳門','Explore Macau')} ${I('arrowUpRight',15)}</span>`}
+    </a>
     <div class="hero-bento">
      <a class="hero-bento-stat" href="#map">
       <strong class="stat-num" data-count="${state.places.length}">0</strong>
@@ -203,6 +259,7 @@ function home(){
  </div></section>`:''}
  ${experiencesSection()}
  </main>`);
+ startHeroCarousel();
 }
 const clipText=(v,max=50)=>{const s=String(v||'').trim();return s.length>max?`${s.slice(0,max).trimEnd()}...`:s};
 function expList(){return (state.site.experiences?.length?state.site.experiences:fallbackSite.experiences)||[]}
@@ -302,7 +359,7 @@ function ctaBand(){
   <div class="cta-glow" aria-hidden="true"></div>
   <div class="cta-copy"><p class="eyebrow"><span class="live-dot"></span>${tx('參與投稿 · CONTRIBUTE','CONTRIBUTE')}</p><h2>${tx('你心中，也有一個<br>澳門的好地方嗎？','Know a place in Macau<br>that deserves to be found?')}</h2><p>${tx('把你珍惜的店、地方、人物或行動分享出來。五個簡單步驟，讓更多人看見它。','Share a shop, place, person or action you care about. Five short steps, and more people can find it.')}</p></div>
   <a class="button" href="#contribute">${tx('推薦一個地方','Recommend a place')} ${I('arrow',18)}</a>
-  <img class="cta-art" src="assets/flat-youth.webp" alt="" loading="lazy">
+  <img class="cta-art" src="assets/place-ecofun-lammautong-1.jpg" alt="" loading="lazy">
  </div></div></section>`;
 }
 function articleTone(a){return mapCategories[state.places.find(p=>p.id===a.place_id)?.cat]?.color||'#28CD41'}
@@ -660,7 +717,7 @@ function about(){
  layout(`<main class="about-page">
  <section class="about-hero"><div class="container about-grid">
   <div class="about-copy" data-reveal><h1>${splitLines(S('aboutTitle')||T().aboutTitle)}</h1><p class="lead">${esc(S('aboutBody')||T().aboutBody)}</p><a class="button" href="#map">${T().explore} ${I('arrow')}</a></div>
-  <div class="about-media" data-reveal style="--i:1"><img data-parallax="-0.05" src="${esc(imagePath(s.aboutImage))}" alt="${english?'Illustration of the Macau waterfront':'澳門海濱插畫'}"></div>
+  <div class="about-media" data-reveal style="--i:1"><img data-parallax="-0.05" src="${esc(imagePath(s.aboutImage))}" alt="${english?'Macau ecological scenery':'澳門生態景觀'}"></div>
  </div></section>
  <section class="container contact-section" aria-labelledby="contact-heading">
   ${sectionHead(`<span id="contact-heading">${english?'Contact us':'聯絡我們'}</span>`,{intro:english?'Get in touch to explore opportunities to work together.':'歡迎與我們聯絡，一起探索合作的可能。'})}
@@ -672,7 +729,7 @@ function notFound(){layout(`<main class="not-found container"><h1>${tx('這條�
 
 /* ───────────── Router ───────────── */
 function parseHash(){const raw=location.hash.slice(1)||'home';const [path,qs='']=raw.split('?');const [page,id='']=path.split('/');state.page=navKeys.includes(page)||['place','route','article'].includes(page)?page:'home';state.id=decodeURIComponent(id);const p=new URLSearchParams(qs);state.fromRoute=p.get('route')||'';state.mapPlace=p.get('place')||'';if(state.mapPlace){state.view='map';state.cat='全部';state.area='全部';state.query=''}if(state.page==='map'&&Object.hasOwn(mapCategories,p.get('cat'))){state.cat=p.get('cat');state.area='全部';state.query=''}}
-function draw(){closeExpModal();disposeMap();parseHash();({home,map:mapPage,place:placePage,routes:routesPage,route:routePage,stories:storiesPage,article:articlePage,contribute,about}[state.page]||home)();document.documentElement.lang=state.lang==='en'?'en':'zh-Hant';document.documentElement.classList.toggle('nav-open',false);scrollTo(0,0)}
+function draw(){disposeHeroCarousel();closeExpModal();disposeMap();parseHash();({home,map:mapPage,place:placePage,routes:routesPage,route:routePage,stories:storiesPage,article:articlePage,contribute,about}[state.page]||home)();document.documentElement.lang=state.lang==='en'?'en':'zh-Hant';document.documentElement.classList.toggle('nav-open',false);scrollTo(0,0)}
 function render(){
  if(state.booted&&document.startViewTransition&&!reducedMotion())document.startViewTransition(draw);
  else draw();
@@ -700,6 +757,8 @@ document.addEventListener('click',e=>{
  const a=e.target.closest('[data-action]'),f=e.target.closest('[data-filter]'),v=e.target.closest('[data-view]'),q=e.target.closest('[data-quick]'),card=e.target.closest('.map-with-sheet [data-place-card]');
  if(card&&!e.metaKey&&!e.ctrlKey&&focusPlaceOnMap(card.dataset.placeCard)){e.preventDefault();return}
  const action=a?.dataset.action;
+ if(action==='hero-prev'){e.preventDefault();e.stopPropagation();showHeroSlide(heroIndex-1);return}
+ if(action==='hero-next'){e.preventDefault();e.stopPropagation();showHeroSlide(heroIndex+1);return}
  if(action==='close-exp-modal')closeExpModal();
  if(action==='back-to-top')window.scrollTo({top:0,behavior:reducedMotion()?'instant':'smooth'});
  if(action==='route-stops'){e.preventDefault();$('#route-stops')?.scrollIntoView({behavior:reducedMotion()?'instant':'smooth',block:'start'})}
