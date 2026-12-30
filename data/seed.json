@@ -578,7 +578,7 @@
       "lat": 22.196048,
       "lng": 113.544389,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-taste-of-light.jpg"
     },
     {
       "id": "catalog-48",
@@ -967,7 +967,7 @@
       "lat": 22.141286,
       "lng": 113.555402,
       "coordinateSource": "https://www.openstreetmap.org/way/314892593",
-      "img": ""
+      "img": "assets/place-cotai-eco-1.jpg\nassets/place-cotai-eco-2.jpg\nassets/place-cotai-eco-3.jpg"
     },
     {
       "id": "catalog-98",
@@ -2183,7 +2183,7 @@
       "lat": 22.130273,
       "lng": 113.564487,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-ecofun-seacpaiwan.jpg"
     },
     {
       "id": "catalog-170",
@@ -2203,7 +2203,7 @@
       "lat": 22.212939,
       "lng": 113.537958,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-ecofun-qingzhou.jpg"
     },
     {
       "id": "catalog-171",
@@ -2223,7 +2223,7 @@
       "lat": 22.212761,
       "lng": 113.553242,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-ecofun-iaohon.jpg"
     },
     {
       "id": "catalog-172",
