@@ -178,7 +178,7 @@
       "lat": 22.161060876023814,
       "lng": 113.55177531267974,
       "coordinateSource": "",
-      "img": "assets/catalog-c68725cb-9d68-5958-a5b1-1986258b8fe9.webp"
+      "img": "assets/place-tiangengge-puti-1.jpg\nassets/place-tiangengge-puti-2.jpg\nassets/place-tiangengge-puti-3.jpg"
     },
     {
       "id": "catalog-14",
@@ -218,7 +218,7 @@
       "lat": 22.143988160302886,
       "lng": 113.57275021719283,
       "coordinateSource": "",
-      "img": "assets/catalog-a51f9bf9-a21d-5445-bfb7-e4944615ceac.webp"
+      "img": "assets/place-tiangengge-glp.jpg"
     },
     {
       "id": "catalog-16",
@@ -398,7 +398,7 @@
       "lat": 22.160446459807474,
       "lng": 113.55364811935246,
       "coordinateSource": "",
-      "img": "assets/catalog-a47c6ece-c81f-5d58-bbdc-0c67023067ca.webp"
+      "img": "assets/place-love-veggie-1.jpg\nassets/place-love-veggie-2.jpg"
     },
     {
       "id": "catalog-30",
@@ -438,7 +438,7 @@
       "lat": 22.16135037386646,
       "lng": 113.551599227211,
       "coordinateSource": "",
-      "img": "assets/catalog-844eb412-2a82-56ab-8152-2a3ae1e6834d.webp"
+      "img": "assets/place-puti-veg-1.jpg\nassets/place-puti-veg-2.jpg"
     },
     {
       "id": "catalog-32",
@@ -927,7 +927,7 @@
       "lat": 22.160928,
       "lng": 113.544191,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-sp-tailor-hut.jpg"
     },
     {
       "id": "catalog-96",
@@ -2060,7 +2060,7 @@
       "lat": 22.12632,
       "lng": 113.55865,
       "coordinateSource": "",
-      "img": ""
+      "img": "assets/place-seacpaiwan-edu-1.jpg\nassets/place-seacpaiwan-edu-2.jpg\nassets/place-seacpaiwan-edu-3.jpg\nassets/place-seacpaiwan-edu-4.jpg"
     },
     {
       "id": "catalog-158",
@@ -2712,6 +2712,33 @@
       "status": "published",
       "created_at": "2026-12-28T01:33:00.000Z",
       "updated_at": "2026-12-28T01:33:00.000Z"
+    },
+    {
+      "id": "place-lejiushi",
+      "name": "樂舊時",
+      "en": "",
+      "cat": "買",
+      "area": "氹仔",
+      "address": "澳門氹仔海洋花園大馬路522-526號海洋廣場1樓",
+      "address_en": "1/F, Ocean Plaza, Avenida dos Jardins do Oceano 522-526, Taipa, Macau",
+      "lat": 22.160952,
+      "lng": 113.544191,
+      "tags": [
+        "重用",
+        "減廢"
+      ],
+      "desc": "",
+      "desc_en": "",
+      "story": "",
+      "story_en": "",
+      "hours": "週三至週五 13:00–19:00",
+      "hours_en": "Wed–Fri 13:00–19:00",
+      "phone": "+853 6677 3143",
+      "website": "",
+      "img": "assets/place-lejiushi-1.jpg\nassets/place-lejiushi-2.jpg",
+      "status": "published",
+      "created_at": "2026-12-30T01:25:00.000Z",
+      "updated_at": "2026-12-30T01:25:00.000Z"
     }
   ],
   "routes": [],
